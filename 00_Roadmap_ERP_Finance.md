@@ -1,18 +1,18 @@
-\# OKRs NGHIÊN CỨU ERP \& ERP FINANCE
+# OKRs NGHIÊN CỨU ERP & ERP FINANCE
 
 Thời gian: 26/08/2026 – 29/08/2026
 
 
 
-\---
+---
 
 
 
-\# 1. OBJECTIVE
+# 1. OBJECTIVE
 
 
 
-\## O
+## O
 
 Đến ngày 29/08/2026, tôi thực sự hiểu ERP và hiểu sâu phân hệ Tài chính, đến mức có thể tự giải thích, phân tích, vẽ lại các quy trình và trao đổi tự nhiên khi có người bàn về chủ đề này.
 
@@ -24,75 +24,75 @@ Mục tiêu không phải là học thuộc định nghĩa hay hoàn thành mộ
 
 Mục tiêu là kiến thức phải trở thành kiến thức của bản thân:
 
-\- Có thể tự giải thích bằng lời của mình.
+- Có thể tự giải thích bằng lời của mình.
 
-\- Có thể tự đưa ra ví dụ.
+- Có thể tự đưa ra ví dụ.
 
-\- Có thể tự vẽ sơ đồ.
+- Có thể tự vẽ sơ đồ.
 
-\- Có thể liên kết các khái niệm với nhau.
+- Có thể liên kết các khái niệm với nhau.
 
-\- Có thể trả lời câu hỏi phát sinh.
+- Có thể trả lời câu hỏi phát sinh.
 
-\- Có thể nói liên tục về ERP Finance mà không phụ thuộc vào tài liệu.
+- Có thể nói liên tục về ERP Finance mà không phụ thuộc vào tài liệu.
 
-\- Có thể tự viết báo cáo tối thiểu 5 trang A4.
-
-
-
-\---
+- Có thể tự viết báo cáo tối thiểu 5 trang A4.
 
 
 
-\# 2. KEY RESULTS
+---
 
 
 
-\## KR1 — ERP Foundation
+# 2. KEY RESULTS
+
+
+
+## KR1 — ERP Foundation
 
 
 
 Không sử dụng tài liệu, tự giải thích rõ ràng được:
 
-\- ERP là gì.
+- ERP là gì.
 
-\- Vì sao doanh nghiệp cần ERP.
+- Vì sao doanh nghiệp cần ERP.
 
-\- Các phân hệ ERP chính.
+- Các phân hệ ERP chính.
 
-\- Shared Data là gì.
+- Shared Data là gì.
 
-\- ERP Integration là gì.
+- ERP Integration là gì.
 
-\- Các phân hệ liên kết với nhau như thế nào.
+- Các phân hệ liên kết với nhau như thế nào.
 
 
 
 Đồng thời:
 
-\- Tự vẽ được một sơ đồ tổng quan ERP.
+- Tự vẽ được một sơ đồ tổng quan ERP.
 
 
 
-\### Điều kiện đạt KR1
+### Điều kiện đạt KR1
 
-\- Có thể nói về ERP khoảng 3–5 phút mà không nhìn tài liệu.
+- Có thể nói về ERP khoảng 3–5 phút mà không nhìn tài liệu.
 
-\- Có thể giải thích tại sao các phòng ban không nên hoạt động với dữ liệu riêng biệt.
+- Có thể giải thích tại sao các phòng ban không nên hoạt động với dữ liệu riêng biệt.
 
-\- Có thể giải thích một nghiệp vụ ở một phòng ban ảnh hưởng đến phòng ban khác như thế nào.
+- Có thể giải thích một nghiệp vụ ở một phòng ban ảnh hưởng đến phòng ban khác như thế nào.
 
-\- ERP ≥ 3/5.
+- ERP ≥ 3/5.
 
-\- ERP Integration ≥ 3/5.
-
-
-
-\---
+- ERP Integration ≥ 3/5.
 
 
 
-\## KR2 — Finance Core
+---
+
+
+
+## KR2 — Finance Core
 
 
 
@@ -100,33 +100,33 @@ Tự giải thích và liên kết được các thành phần cốt lõi của 
 
 
 
-\- General Ledger (GL).
+- General Ledger (GL).
 
-\- Accounts Payable (AP).
+- Accounts Payable (AP).
 
-\- Accounts Receivable (AR).
+- Accounts Receivable (AR).
 
-\- Asset Accounting.
+- Asset Accounting.
 
-\- Cash/Bank Management.
+- Cash/Bank Management.
 
-\- Chart of Accounts.
+- Chart of Accounts.
 
-\- Journal Entry.
+- Journal Entry.
 
 
 
 Đồng thời:
 
-\- Hiểu dữ liệu tài chính được tạo ra từ đâu.
+- Hiểu dữ liệu tài chính được tạo ra từ đâu.
 
-\- Hiểu các thành phần Finance liên kết với nhau như thế nào.
+- Hiểu các thành phần Finance liên kết với nhau như thế nào.
 
-\- Tự vẽ được sơ đồ cấu trúc Finance.
+- Tự vẽ được sơ đồ cấu trúc Finance.
 
 
 
-\### Điều kiện đạt KR2
+### Điều kiện đạt KR2
 
 Không chỉ biết:
 
@@ -144,37 +144,37 @@ Mà phải giải thích được các câu hỏi kiểu:
 
 
 
-\- AP khác GL như thế nào?
+- AP khác GL như thế nào?
 
-\- AR khác Cash như thế nào?
+- AR khác Cash như thế nào?
 
-\- Khách chưa thanh toán thì AR có tồn tại không?
+- Khách chưa thanh toán thì AR có tồn tại không?
 
-\- Khi doanh nghiệp thanh toán nhà cung cấp thì AP và Cash thay đổi thế nào?
+- Khi doanh nghiệp thanh toán nhà cung cấp thì AP và Cash thay đổi thế nào?
 
-\- Journal Entry liên quan đến GL như thế nào?
+- Journal Entry liên quan đến GL như thế nào?
 
-\- Tại sao doanh nghiệp cần Chart of Accounts?
+- Tại sao doanh nghiệp cần Chart of Accounts?
 
 
 
 Mục tiêu:
 
-\- GL ≥ 3/5.
+- GL ≥ 3/5.
 
-\- AP ≥ 3/5.
+- AP ≥ 3/5.
 
-\- AR ≥ 3/5.
+- AR ≥ 3/5.
 
-\- Finance Core ≥ 3/5.
-
-
-
-\---
+- Finance Core ≥ 3/5.
 
 
 
-\## KR3 — Business Process \& Integration
+---
+
+
+
+## KR3 — Business Process & Integration
 
 
 
@@ -182,13 +182,13 @@ Không nhìn tài liệu, tự trình bày và vẽ được:
 
 
 
-\### Procure-to-Pay (P2P)
+### Procure-to-Pay (P2P)
 
 Từ khi doanh nghiệp phát sinh nhu cầu mua cho đến khi thanh toán nhà cung cấp.
 
 
 
-\### Order-to-Cash (O2C)
+### Order-to-Cash (O2C)
 
 Từ khi khách hàng đặt hàng cho đến khi doanh nghiệp nhận được tiền.
 
@@ -196,41 +196,41 @@ Từ khi khách hàng đặt hàng cho đến khi doanh nghiệp nhận được
 
 Đồng thời:
 
-\- Xác định Finance xuất hiện tại những bước nào.
+- Xác định Finance xuất hiện tại những bước nào.
 
-\- Giải thích Finance tích hợp với Purchasing.
+- Giải thích Finance tích hợp với Purchasing.
 
-\- Giải thích Finance tích hợp với Sales.
+- Giải thích Finance tích hợp với Sales.
 
-\- Giải thích Finance tích hợp với Inventory.
+- Giải thích Finance tích hợp với Inventory.
 
-\- Hiểu AP, AR, Cash và GL xuất hiện ở đâu trong các business process.
-
-
-
-\### Điều kiện đạt KR3
-
-\- Tự vẽ P2P không nhìn tài liệu.
-
-\- Tự vẽ O2C không nhìn tài liệu.
-
-\- Tự kể được một case mua hàng end-to-end.
-
-\- Tự kể được một case bán hàng end-to-end.
-
-\- P2P ≥ 3/5.
-
-\- O2C ≥ 3/5.
-
-\- Integration ≥ 3/5.
+- Hiểu AP, AR, Cash và GL xuất hiện ở đâu trong các business process.
 
 
 
-\---
+### Điều kiện đạt KR3
+
+- Tự vẽ P2P không nhìn tài liệu.
+
+- Tự vẽ O2C không nhìn tài liệu.
+
+- Tự kể được một case mua hàng end-to-end.
+
+- Tự kể được một case bán hàng end-to-end.
+
+- P2P ≥ 3/5.
+
+- O2C ≥ 3/5.
+
+- Integration ≥ 3/5.
 
 
 
-\## KR4 — Mastery Output
+---
+
+
+
+## KR4 — Mastery Output
 
 
 
@@ -238,19 +238,19 @@ Từ khi khách hàng đặt hàng cho đến khi doanh nghiệp nhận được
 
 
 
-\- Tự Brain Dump kiến thức ERP Finance.
+- Tự Brain Dump kiến thức ERP Finance.
 
-\- Tự vẽ ít nhất 3 sơ đồ.
+- Tự vẽ ít nhất 3 sơ đồ.
 
-\- Tự nói tối thiểu 10 phút về ERP Finance.
+- Tự nói tối thiểu 10 phút về ERP Finance.
 
-\- Trả lời được các câu hỏi kiểm tra ngẫu nhiên.
+- Trả lời được các câu hỏi kiểm tra ngẫu nhiên.
 
-\- Tự hoàn thành báo cáo tối thiểu 5 trang A4.
+- Tự hoàn thành báo cáo tối thiểu 5 trang A4.
 
-\- Nội dung báo cáo chủ yếu được viết từ cách hiểu của bản thân.
+- Nội dung báo cáo chủ yếu được viết từ cách hiểu của bản thân.
 
-\- Không copy-paste từ Google hoặc AI.
+- Không copy-paste từ Google hoặc AI.
 
 
 
@@ -258,23 +258,23 @@ Các sơ đồ tối thiểu:
 
 
 
-1\. ERP Overview.
+1. ERP Overview.
 
-2\. Finance Architecture.
+2. Finance Architecture.
 
-3\. P2P và/hoặc O2C.
-
-
-
-\---
+3. P2P và/hoặc O2C.
 
 
 
-\# 3. KIẾN THỨC CẦN BIẾT ĐỂ ĐẠT TỪNG KR
+---
 
 
 
-\# KR1 — ERP FOUNDATION
+# 3. KIẾN THỨC CẦN BIẾT ĐỂ ĐẠT TỪNG KR
+
+
+
+# KR1 — ERP FOUNDATION
 
 
 
@@ -282,19 +282,19 @@ Cần biết:
 
 
 
-1\. ERP là gì.
+1. ERP là gì.
 
-2\. Enterprise là gì.
+2. Enterprise là gì.
 
-3\. Resource là gì.
+3. Resource là gì.
 
-4\. Planning trong ERP mang ý nghĩa gì.
+4. Planning trong ERP mang ý nghĩa gì.
 
-5\. Doanh nghiệp gặp vấn đề gì khi chưa có ERP.
+5. Doanh nghiệp gặp vấn đề gì khi chưa có ERP.
 
-6\. ERP giải quyết các vấn đề đó như thế nào.
+6. ERP giải quyết các vấn đề đó như thế nào.
 
-7\. Các phân hệ ERP chính:
+7. Các phân hệ ERP chính:
 
 &#x20;  - Sales.
 
@@ -308,25 +308,25 @@ Cần biết:
 
 &#x20;  - Manufacturing.
 
-8\. Shared Data là gì.
+8. Shared Data là gì.
 
-9\. Data Silos là gì ở mức khái niệm.
+9. Data Silos là gì ở mức khái niệm.
 
-10\. ERP Integration là gì.
+10. ERP Integration là gì.
 
-11\. Vì sao các module không hoạt động độc lập.
+11. Vì sao các module không hoạt động độc lập.
 
-12\. Một nghiệp vụ có thể ảnh hưởng nhiều bộ phận như thế nào.
+12. Một nghiệp vụ có thể ảnh hưởng nhiều bộ phận như thế nào.
 
-13\. Finance nằm ở đâu trong ERP.
-
-
-
-\---
+13. Finance nằm ở đâu trong ERP.
 
 
 
-\# KR2 — FINANCE CORE
+---
+
+
+
+# KR2 — FINANCE CORE
 
 
 
@@ -334,29 +334,29 @@ Cần biết:
 
 
 
-\## Finance Overview
+## Finance Overview
 
-\- Finance trong ERP quản lý gì.
+- Finance trong ERP quản lý gì.
 
-\- Finance nhận dữ liệu từ đâu.
+- Finance nhận dữ liệu từ đâu.
 
-\- Finance đóng vai trò gì với toàn doanh nghiệp.
+- Finance đóng vai trò gì với toàn doanh nghiệp.
 
 
 
-\## General Ledger
+## General Ledger
 
-\- Account.
+- Account.
 
-\- General Ledger.
+- General Ledger.
 
-\- Chart of Accounts.
+- Chart of Accounts.
 
-\- Journal Entry.
+- Journal Entry.
 
-\- Debit/Credit ở mức ý nghĩa cơ bản.
+- Debit/Credit ở mức ý nghĩa cơ bản.
 
-\- Business Transaction tạo ra dữ liệu kế toán như thế nào.
+- Business Transaction tạo ra dữ liệu kế toán như thế nào.
 
 
 
@@ -374,43 +374,43 @@ Business Transaction
 
 
 
-\## Accounts Payable
+## Accounts Payable
 
-\- Vendor.
+- Vendor.
 
-\- Vendor Invoice.
+- Vendor Invoice.
 
-\- Khoản phải trả.
+- Khoản phải trả.
 
-\- Payment.
+- Payment.
 
-\- AP liên kết với GL như thế nào.
-
-
-
-\## Accounts Receivable
-
-\- Customer.
-
-\- Customer Invoice.
-
-\- Khoản phải thu.
-
-\- Customer Payment.
-
-\- AR liên kết với GL như thế nào.
+- AP liên kết với GL như thế nào.
 
 
 
-\## Asset Accounting
+## Accounts Receivable
 
-\- Fixed Asset.
+- Customer.
 
-\- Acquisition Value.
+- Customer Invoice.
 
-\- Depreciation.
+- Khoản phải thu.
 
-\- Book Value.
+- Customer Payment.
+
+- AR liên kết với GL như thế nào.
+
+
+
+## Asset Accounting
+
+- Fixed Asset.
+
+- Acquisition Value.
+
+- Depreciation.
+
+- Book Value.
 
 
 
@@ -418,21 +418,21 @@ Không cần đào sâu công thức khấu hao.
 
 
 
-\## Cash/Bank Management
+## Cash/Bank Management
 
-\- Cash In.
+- Cash In.
 
-\- Cash Out.
+- Cash Out.
 
-\- Bank Account.
+- Bank Account.
 
-\- Payment.
+- Payment.
 
-\- Bank Reconciliation ở mức khái niệm.
+- Bank Reconciliation ở mức khái niệm.
 
 
 
-\## Finance Architecture
+## Finance Architecture
 
 Phải hiểu quan hệ tổng quát:
 
@@ -448,15 +448,15 @@ Cash ────┘
 
 
 
-\---
+---
 
 
 
-\# KR3 — BUSINESS PROCESS \& INTEGRATION
+# KR3 — BUSINESS PROCESS & INTEGRATION
 
 
 
-\## Procure-to-Pay
+## Procure-to-Pay
 
 
 
@@ -484,17 +484,17 @@ Need
 
 Tại mỗi bước phải biết:
 
-\- Bước đó có ý nghĩa gì.
+- Bước đó có ý nghĩa gì.
 
-\- Bộ phận/module nào tham gia.
+- Bộ phận/module nào tham gia.
 
-\- Finance đã tham gia chưa.
+- Finance đã tham gia chưa.
 
-\- Dữ liệu gì được tạo ra.
+- Dữ liệu gì được tạo ra.
 
 
 
-\## Order-to-Cash
+## Order-to-Cash
 
 
 
@@ -520,15 +520,15 @@ Customer Order
 
 Tại mỗi bước phải biết:
 
-\- Bước đó có ý nghĩa gì.
+- Bước đó có ý nghĩa gì.
 
-\- Module nào tham gia.
+- Module nào tham gia.
 
-\- Finance xuất hiện ở đâu.
+- Finance xuất hiện ở đâu.
 
 
 
-\## Integration
+## Integration
 
 
 
@@ -548,19 +548,19 @@ Không học ERP Integration chỉ như một định nghĩa.
 
 
 
-\---
+---
 
 
 
-\# 4. ACTIONS CỤ THỂ
+# 4. ACTIONS CỤ THỂ
 
 
 
-\# KR1 — ERP FOUNDATION
+# KR1 — ERP FOUNDATION
 
 
 
-\## Action 1.1 — Xây bức tranh trước ERP và sau ERP
+## Action 1.1 — Xây bức tranh trước ERP và sau ERP
 
 
 
@@ -568,19 +568,19 @@ Tự trả lời:
 
 
 
-\- Doanh nghiệp có những phòng ban nào?
+- Doanh nghiệp có những phòng ban nào?
 
-\- Nếu Sales, Kho, Purchasing, Finance mỗi phòng giữ dữ liệu riêng thì điều gì xảy ra?
+- Nếu Sales, Kho, Purchasing, Finance mỗi phòng giữ dữ liệu riêng thì điều gì xảy ra?
 
-\- Có thể xảy ra dữ liệu trùng lặp không?
+- Có thể xảy ra dữ liệu trùng lặp không?
 
-\- Có thể xảy ra dữ liệu không đồng nhất không?
+- Có thể xảy ra dữ liệu không đồng nhất không?
 
-\- ERP giải quyết vấn đề đó như thế nào?
+- ERP giải quyết vấn đề đó như thế nào?
 
 
 
-\### Output
+### Output
 
 Tự tạo một ví dụ:
 
@@ -598,11 +598,11 @@ so với:
 
 
 
-\---
+---
 
 
 
-\## Action 1.2 — Hiểu ERP bằng bản chất
+## Action 1.2 — Hiểu ERP bằng bản chất
 
 
 
@@ -626,25 +626,25 @@ Sau đó tự trả lời:
 
 
 
-\- ERP quản lý cái gì?
+- ERP quản lý cái gì?
 
-\- Vì sao gọi là Enterprise Resource Planning?
+- Vì sao gọi là Enterprise Resource Planning?
 
-\- ERP khác một phần mềm đơn lẻ ở đâu?
+- ERP khác một phần mềm đơn lẻ ở đâu?
 
 
 
-\### Output
+### Output
 
 Tự nói 2–3 phút về ERP.
 
 
 
-\---
+---
 
 
 
-\## Action 1.3 — Hiểu các phân hệ chính
+## Action 1.3 — Hiểu các phân hệ chính
 
 
 
@@ -652,17 +652,17 @@ Tìm hiểu ở mức cơ bản:
 
 
 
-\- Sales.
+- Sales.
 
-\- Purchasing / Procurement.
+- Purchasing / Procurement.
 
-\- Inventory.
+- Inventory.
 
-\- Finance.
+- Finance.
 
-\- HR.
+- HR.
 
-\- Manufacturing.
+- Manufacturing.
 
 
 
@@ -678,7 +678,7 @@ Chỉ cần trả lời:
 
 
 
-\### Output
+### Output
 
 Tạo bảng:
 
@@ -702,11 +702,11 @@ Tạo bảng:
 
 
 
-\---
+---
 
 
 
-\## Action 1.4 — Hiểu Shared Data và Integration
+## Action 1.4 — Hiểu Shared Data và Integration
 
 
 
@@ -722,11 +722,11 @@ Tự phân tích:
 
 
 
-\- Sales biết gì?
+- Sales biết gì?
 
-\- Inventory thay đổi gì?
+- Inventory thay đổi gì?
 
-\- Finance nhận được thông tin gì?
+- Finance nhận được thông tin gì?
 
 
 
@@ -742,25 +742,25 @@ Tự phân tích:
 
 
 
-\- Purchasing làm gì?
+- Purchasing làm gì?
 
-\- Inventory thay đổi gì?
+- Inventory thay đổi gì?
 
-\- Finance bị ảnh hưởng như thế nào?
+- Finance bị ảnh hưởng như thế nào?
 
 
 
-\### Output
+### Output
 
 Hai ví dụ cho thấy một nghiệp vụ có thể tác động nhiều module.
 
 
 
-\---
+---
 
 
 
-\## Action 1.5 — Tự vẽ ERP
+## Action 1.5 — Tự vẽ ERP
 
 
 
@@ -784,17 +784,17 @@ Sales     Inventory      Finance
 
 
 
-\### Output
+### Output
 
 Một sơ đồ ERP do chính mình vẽ.
 
 
 
-\---
+---
 
 
 
-\## Action 1.6 — Kiểm tra KR1
+## Action 1.6 — Kiểm tra KR1
 
 
 
@@ -806,17 +806,17 @@ Tự trả lời:
 
 
 
-1\. ERP là gì?
+1. ERP là gì?
 
-2\. Vì sao doanh nghiệp cần ERP?
+2. Vì sao doanh nghiệp cần ERP?
 
-3\. ERP gồm những module chính nào?
+3. ERP gồm những module chính nào?
 
-4\. Shared Data là gì?
+4. Shared Data là gì?
 
-5\. ERP Integration là gì?
+5. ERP Integration là gì?
 
-6\. Finance nằm ở đâu trong ERP?
+6. Finance nằm ở đâu trong ERP?
 
 
 
@@ -830,15 +830,15 @@ Không học lại toàn bộ KR1.
 
 
 
-\---
+---
 
 
 
-\# KR2 — FINANCE CORE
+# KR2 — FINANCE CORE
 
 
 
-\## Action 2.1 — Hiểu Finance giải quyết vấn đề gì
+## Action 2.1 — Hiểu Finance giải quyết vấn đề gì
 
 
 
@@ -854,33 +854,33 @@ Ví dụ:
 
 
 
-\- Doanh nghiệp đang có bao nhiêu tiền?
+- Doanh nghiệp đang có bao nhiêu tiền?
 
-\- Ai đang nợ doanh nghiệp?
+- Ai đang nợ doanh nghiệp?
 
-\- Doanh nghiệp đang nợ ai?
+- Doanh nghiệp đang nợ ai?
 
-\- Doanh nghiệp sở hữu những tài sản nào?
+- Doanh nghiệp sở hữu những tài sản nào?
 
-\- Giá trị tài sản còn bao nhiêu?
+- Giá trị tài sản còn bao nhiêu?
 
-\- Những giao dịch tài chính nào đã xảy ra?
+- Những giao dịch tài chính nào đã xảy ra?
 
-\- Cuối kỳ tình hình tài chính của doanh nghiệp thế nào?
+- Cuối kỳ tình hình tài chính của doanh nghiệp thế nào?
 
 
 
-\### Output
+### Output
 
 5–8 ý tự mô tả vai trò của Finance.
 
 
 
-\---
+---
 
 
 
-\## Action 2.2 — Học GL trước
+## Action 2.2 — Học GL trước
 
 
 
@@ -888,15 +888,15 @@ Tìm hiểu:
 
 
 
-\- Account.
+- Account.
 
-\- Chart of Accounts.
+- Chart of Accounts.
 
-\- Debit/Credit.
+- Debit/Credit.
 
-\- Journal Entry.
+- Journal Entry.
 
-\- General Ledger.
+- General Ledger.
 
 
 
@@ -914,17 +914,17 @@ Business Transaction
 
 
 
-\### Output
+### Output
 
 Tự giải thích chuỗi trên bằng lời của mình.
 
 
 
-\---
+---
 
 
 
-\## Action 2.3 — Học AP bằng case
+## Action 2.3 — Học AP bằng case
 
 
 
@@ -956,27 +956,27 @@ Tự trả lời:
 
 
 
-\- AP xuất hiện khi nào?
+- AP xuất hiện khi nào?
 
-\- Tại sao đây là khoản phải trả?
+- Tại sao đây là khoản phải trả?
 
-\- Khi thanh toán thì chuyện gì xảy ra?
+- Khi thanh toán thì chuyện gì xảy ra?
 
-\- AP liên quan tới GL như thế nào?
+- AP liên quan tới GL như thế nào?
 
 
 
-\### Output
+### Output
 
 Tự kể hoàn chỉnh case AP.
 
 
 
-\---
+---
 
 
 
-\## Action 2.4 — Học AR bằng case
+## Action 2.4 — Học AR bằng case
 
 
 
@@ -1012,19 +1012,19 @@ AP vs AR.
 
 
 
-\### Output
+### Output
 
-\- Một case AR hoàn chỉnh.
+- Một case AR hoàn chỉnh.
 
-\- Một bảng so sánh AP và AR.
-
-
-
-\---
+- Một bảng so sánh AP và AR.
 
 
 
-\## Action 2.5 — Asset Accounting
+---
+
+
+
+## Action 2.5 — Asset Accounting
 
 
 
@@ -1040,13 +1040,13 @@ Tìm hiểu:
 
 
 
-\- Asset.
+- Asset.
 
-\- Acquisition Value.
+- Acquisition Value.
 
-\- Depreciation.
+- Depreciation.
 
-\- Book Value.
+- Book Value.
 
 
 
@@ -1054,17 +1054,17 @@ Không cần học sâu công thức kế toán.
 
 
 
-\### Output
+### Output
 
 Tự giải thích vòng đời tài sản bằng case máy chủ.
 
 
 
-\---
+---
 
 
 
-\## Action 2.6 — Cash/Bank Management
+## Action 2.6 — Cash/Bank Management
 
 
 
@@ -1072,17 +1072,17 @@ Tự tìm hiểu:
 
 
 
-\- Tiền của doanh nghiệp thực sự nằm ở đâu?
+- Tiền của doanh nghiệp thực sự nằm ở đâu?
 
-\- Customer Payment đi đâu?
+- Customer Payment đi đâu?
 
-\- Vendor Payment lấy tiền từ đâu?
+- Vendor Payment lấy tiền từ đâu?
 
-\- Bank Reconciliation dùng để làm gì?
+- Bank Reconciliation dùng để làm gì?
 
 
 
-\### Output
+### Output
 
 
 
@@ -1098,11 +1098,11 @@ AP / AR
 
 
 
-\---
+---
 
 
 
-\## Action 2.7 — Nối toàn bộ Finance
+## Action 2.7 — Nối toàn bộ Finance
 
 
 
@@ -1132,17 +1132,17 @@ Sau đó giải thích:
 
 
 
-\### Output
+### Output
 
 Finance Architecture.
 
 
 
-\---
+---
 
 
 
-\## Action 2.8 — Q\&A chéo KR2
+## Action 2.8 — Q&A chéo KR2
 
 
 
@@ -1154,31 +1154,31 @@ Tự trả lời:
 
 
 
-\- AP khác GL như thế nào?
+- AP khác GL như thế nào?
 
-\- AR khác Cash như thế nào?
+- AR khác Cash như thế nào?
 
-\- Khách chưa trả tiền thì AR đã tồn tại chưa?
+- Khách chưa trả tiền thì AR đã tồn tại chưa?
 
-\- Thanh toán vendor thì AP và Cash thay đổi thế nào?
+- Thanh toán vendor thì AP và Cash thay đổi thế nào?
 
-\- Journal Entry liên quan GL như thế nào?
+- Journal Entry liên quan GL như thế nào?
 
-\- Vì sao cần Chart of Accounts?
+- Vì sao cần Chart of Accounts?
 
-\- Asset Accounting liên quan Finance như thế nào?
-
-
-
-\---
+- Asset Accounting liên quan Finance như thế nào?
 
 
 
-\# KR3 — BUSINESS PROCESS \& INTEGRATION
+---
 
 
 
-\## Action 3.1 — Xây P2P bằng câu chuyện
+# KR3 — BUSINESS PROCESS & INTEGRATION
+
+
+
+## Action 3.1 — Xây P2P bằng câu chuyện
 
 
 
@@ -1216,27 +1216,27 @@ Need
 
 
 
-\- Bước này làm gì?
+- Bước này làm gì?
 
-\- Module nào tham gia?
+- Module nào tham gia?
 
 
 
-\### Output
+### Output
 
 Sơ đồ P2P có:
 
-\- Process Step.
+- Process Step.
 
-\- Module.
-
-
-
-\---
+- Module.
 
 
 
-\## Action 3.2 — Xây O2C bằng câu chuyện
+---
+
+
+
+## Action 3.2 — Xây O2C bằng câu chuyện
 
 
 
@@ -1268,21 +1268,21 @@ Customer Order
 
 
 
-\### Output
+### Output
 
 Sơ đồ O2C có:
 
-\- Process Step.
+- Process Step.
 
-\- Module.
-
-
-
-\---
+- Module.
 
 
 
-\## Action 3.3 — Xác định Finance Touchpoints
+---
+
+
+
+## Action 3.3 — Xác định Finance Touchpoints
 
 
 
@@ -1294,29 +1294,29 @@ Trên P2P và O2C:
 
 
 
-\- Finance bắt đầu xuất hiện khi nào?
+- Finance bắt đầu xuất hiện khi nào?
 
-\- AP xuất hiện khi nào?
+- AP xuất hiện khi nào?
 
-\- AR xuất hiện khi nào?
+- AR xuất hiện khi nào?
 
-\- Cash thay đổi khi nào?
+- Cash thay đổi khi nào?
 
-\- GL nhận dữ liệu khi nào?
+- GL nhận dữ liệu khi nào?
 
 
 
-\### Output
+### Output
 
 Hai sơ đồ có đánh dấu các Finance Touchpoints.
 
 
 
-\---
+---
 
 
 
-\## Action 3.4 — Hiểu Integration qua Process
+## Action 3.4 — Hiểu Integration qua Process
 
 
 
@@ -1332,17 +1332,17 @@ Sales ↔ Inventory ↔ Finance
 
 
 
-\### Output
+### Output
 
 Hai ví dụ Integration bằng business process thật.
 
 
 
-\---
+---
 
 
 
-\## Action 3.5 — End-to-End Case
+## Action 3.5 — End-to-End Case
 
 
 
@@ -1358,37 +1358,37 @@ ABC Computer:
 
 
 
-1\. Cần mua laptop.
+1. Cần mua laptop.
 
-2\. Mua từ nhà cung cấp.
+2. Mua từ nhà cung cấp.
 
-3\. Nhập kho.
+3. Nhập kho.
 
-4\. Nhận invoice.
+4. Nhận invoice.
 
-5\. Thanh toán vendor.
+5. Thanh toán vendor.
 
-6\. Bán laptop cho khách.
+6. Bán laptop cho khách.
 
-7\. Giao hàng.
+7. Giao hàng.
 
-8\. Xuất invoice.
+8. Xuất invoice.
 
-9\. Khách thanh toán.
+9. Khách thanh toán.
 
 
 
-\### Output
+### Output
 
 Một câu chuyện ERP end-to-end từ Purchasing → Inventory → Finance → Sales → Finance.
 
 
 
-\---
+---
 
 
 
-\## Action 3.6 — Kiểm tra KR3
+## Action 3.6 — Kiểm tra KR3
 
 
 
@@ -1400,27 +1400,27 @@ Lấy giấy trắng:
 
 
 
-\- Vẽ P2P.
+- Vẽ P2P.
 
-\- Vẽ O2C.
+- Vẽ O2C.
 
-\- Ghi module tương ứng.
+- Ghi module tương ứng.
 
-\- Chỉ ra Finance Touchpoints.
+- Chỉ ra Finance Touchpoints.
 
-\- Giải thích Integration.
-
-
-
-\---
+- Giải thích Integration.
 
 
 
-\# KR4 — MASTERY
+---
 
 
 
-\## Action 4.1 — Brain Dump
+# KR4 — MASTERY
+
+
+
+## Action 4.1 — Brain Dump
 
 
 
@@ -1436,25 +1436,25 @@ Viết tất cả những gì nhớ về:
 
 
 
-\- ERP.
+- ERP.
 
-\- Integration.
+- Integration.
 
-\- Finance.
+- Finance.
 
-\- GL.
+- GL.
 
-\- AP.
+- AP.
 
-\- AR.
+- AR.
 
-\- Asset.
+- Asset.
 
-\- Cash.
+- Cash.
 
-\- P2P.
+- P2P.
 
-\- O2C.
+- O2C.
 
 
 
@@ -1468,11 +1468,11 @@ Không tra ngay.
 
 
 
-\---
+---
 
 
 
-\## Action 4.2 — Tự vẽ sơ đồ
+## Action 4.2 — Tự vẽ sơ đồ
 
 
 
@@ -1484,13 +1484,13 @@ Không tài liệu.
 
 
 
-1\. ERP Overview.
+1. ERP Overview.
 
-2\. Finance Architecture.
+2. Finance Architecture.
 
-3\. P2P.
+3. P2P.
 
-4\. O2C.
+4. O2C.
 
 
 
@@ -1498,11 +1498,11 @@ Tối thiểu 3 sơ đồ được đưa vào báo cáo.
 
 
 
-\---
+---
 
 
 
-\## Action 4.3 — Oral Test
+## Action 4.3 — Oral Test
 
 
 
@@ -1530,11 +1530,11 @@ Có thể tự thu âm để nghe lại.
 
 
 
-\---
+---
 
 
 
-\## Action 4.4 — Q\&A
+## Action 4.4 — Q&A
 
 
 
@@ -1558,17 +1558,17 @@ Ví dụ:
 
 
 
-\- Công ty nhận Vendor Invoice nhưng chưa thanh toán thì Finance xảy ra chuyện gì?
+- Công ty nhận Vendor Invoice nhưng chưa thanh toán thì Finance xảy ra chuyện gì?
 
-\- AP khác GL thế nào?
+- AP khác GL thế nào?
 
-\- P2P có phải toàn bộ đều thuộc Finance không?
+- P2P có phải toàn bộ đều thuộc Finance không?
 
-\- Sales và Finance kết nối ở đâu?
+- Sales và Finance kết nối ở đâu?
 
-\- Customer chưa thanh toán thì AR và Cash thế nào?
+- Customer chưa thanh toán thì AR và Cash thế nào?
 
-\- Tại sao ERP Integration quan trọng?
+- Tại sao ERP Integration quan trọng?
 
 
 
@@ -1578,15 +1578,15 @@ Sai câu nào:
 
 
 
-\---
+---
 
 
 
-\## Action 4.5 — Viết báo cáo
+## Action 4.5 — Viết báo cáo
 
 
 
-Chỉ viết sau khi Brain Dump + Q\&A tương đối ổn.
+Chỉ viết sau khi Brain Dump + Q&A tương đối ổn.
 
 
 
@@ -1594,27 +1594,27 @@ Yêu cầu:
 
 
 
-\- Tối thiểu 5 trang A4.
+- Tối thiểu 5 trang A4.
 
-\- Tối thiểu 3 sơ đồ.
+- Tối thiểu 3 sơ đồ.
 
-\- Viết bằng cách hiểu của bản thân.
+- Viết bằng cách hiểu của bản thân.
 
-\- Không copy-paste Google/AI.
+- Không copy-paste Google/AI.
 
-\- Nguồn chỉ được mở để kiểm chứng điều không chắc.
-
-
-
-\---
+- Nguồn chỉ được mở để kiểm chứng điều không chắc.
 
 
 
-\# 5. NGUỒN HỌC
+---
 
 
 
-\## Nguyên tắc chọn nguồn
+# 5. NGUỒN HỌC
+
+
+
+## Nguyên tắc chọn nguồn
 
 
 
@@ -1646,11 +1646,11 @@ Action
 
 Không có mục tiêu:
 
-\- học SAP;
+- học SAP;
 
-\- học Oracle;
+- học Oracle;
 
-\- học Odoo.
+- học Odoo.
 
 
 
@@ -1658,15 +1658,15 @@ SAP, Oracle, Microsoft, Odoo chỉ là các ví dụ hoặc nguồn tham khảo 
 
 
 
-\---
+---
 
 
 
-\## KR1 — ERP Foundation
+## KR1 — ERP Foundation
 
 
 
-\### Nguồn chính
+### Nguồn chính
 
 Microsoft ERP Overview / Dynamics ERP resources.
 
@@ -1674,15 +1674,15 @@ Microsoft ERP Overview / Dynamics ERP resources.
 
 Dùng để tìm hiểu:
 
-\- ERP là gì.
+- ERP là gì.
 
-\- Centralized Data.
+- Centralized Data.
 
-\- Data Silos.
+- Data Silos.
 
-\- Cross-department Integration.
+- Cross-department Integration.
 
-\- Các business functions.
+- Các business functions.
 
 
 
@@ -1690,15 +1690,15 @@ Không cần học cách sử dụng Microsoft Dynamics.
 
 
 
-\---
+---
 
 
 
-\## KR2 — Finance Core
+## KR2 — Finance Core
 
 
 
-\### Finance Overview
+### Finance Overview
 
 Odoo Accounting Documentation.
 
@@ -1706,21 +1706,21 @@ Odoo Accounting Documentation.
 
 Dùng để nhìn tổng quan các vùng:
 
-\- Invoice.
+- Invoice.
 
-\- Vendor Bill.
+- Vendor Bill.
 
-\- Payment.
+- Payment.
 
-\- Bank.
+- Bank.
 
-\- Asset.
+- Asset.
 
-\- Reports.
+- Reports.
 
 
 
-\### General Ledger
+### General Ledger
 
 Microsoft Learn — General Ledger.
 
@@ -1728,61 +1728,61 @@ Microsoft Learn — General Ledger.
 
 Dùng cho:
 
-\- GL.
+- GL.
 
-\- Account.
+- Account.
 
-\- Chart of Accounts.
+- Chart of Accounts.
 
-\- Debit/Credit.
+- Debit/Credit.
 
 
 
-\### Journal Entry
+### Journal Entry
 
 Microsoft Learn + Odoo Accounting.
 
 
 
-\### AP
+### AP
 
 Odoo — Vendor Bills.
 
 
 
-\### AR
+### AR
 
 Odoo — Customer Invoices.
 
 
 
-\### Asset Accounting
+### Asset Accounting
 
 Odoo — Assets.
 
 
 
-\### Cash/Bank
+### Cash/Bank
 
 Odoo — Bank and Cash / Bank Reconciliation.
 
 
 
-\---
+---
 
 
 
-\## KR3 — Business Process
+## KR3 — Business Process
 
 
 
-\### P2P
+### P2P
 
 Dùng:
 
-\- Odoo Purchase.
+- Odoo Purchase.
 
-\- Odoo Vendor Bills.
+- Odoo Vendor Bills.
 
 
 
@@ -1798,11 +1798,11 @@ Purchase Order
 
 
 
-\### O2C
+### O2C
 
 Dùng:
 
-\- Odoo Sales / Customer Invoices.
+- Odoo Sales / Customer Invoices.
 
 
 
@@ -1818,7 +1818,7 @@ Sales
 
 
 
-\### Integration
+### Integration
 
 Không cần học thêm một tài liệu riêng.
 
@@ -1826,11 +1826,11 @@ Không cần học thêm một tài liệu riêng.
 
 Dùng chính:
 
-\- P2P.
+- P2P.
 
-\- O2C.
+- O2C.
 
-\- ERP Overview.
+- ERP Overview.
 
 
 
@@ -1838,11 +1838,11 @@ Dùng chính:
 
 
 
-\---
+---
 
 
 
-\## KR4
+## KR4
 
 
 
@@ -1854,11 +1854,11 @@ Chỉ dùng nguồn cũ để kiểm chứng nếu không chắc.
 
 
 
-\---
+---
 
 
 
-\# 6. CÁCH XỬ LÝ NGUỒN TIẾNG ANH
+# 6. CÁCH XỬ LÝ NGUỒN TIẾNG ANH
 
 
 
@@ -1870,21 +1870,21 @@ Quy trình:
 
 
 
-1\. Mở đúng phần cần học.
+1. Mở đúng phần cần học.
 
-2\. Đọc một đoạn ngắn.
+2. Đọc một đoạn ngắn.
 
-3\. Nếu hiểu → tiếp tục.
+3. Nếu hiểu → tiếp tục.
 
-4\. Nếu không hiểu → copy đoạn đó gửi ChatGPT.
+4. Nếu không hiểu → copy đoạn đó gửi ChatGPT.
 
-5\. Yêu cầu giải thích bằng tiếng Việt.
+5. Yêu cầu giải thích bằng tiếng Việt.
 
-6\. Đóng phần giải thích.
+6. Đóng phần giải thích.
 
-7\. Tự diễn đạt lại bằng lời của mình.
+7. Tự diễn đạt lại bằng lời của mình.
 
-8\. Ghi thuật ngữ Anh + cách hiểu tiếng Việt.
+8. Ghi thuật ngữ Anh + cách hiểu tiếng Việt.
 
 
 
@@ -1892,37 +1892,37 @@ Không biến việc nghiên cứu ERP thành việc luyện tiếng Anh.
 
 
 
-\---
+---
 
 
 
-\# 7. LỊCH 26–29/08/2026
+# 7. LỊCH 26–29/08/2026
 
 
 
-\# 26/08 — KR1: ERP FOUNDATION
+# 26/08 — KR1: ERP FOUNDATION
 
 
 
-\## Mục tiêu thắng trong ngày
+## Mục tiêu thắng trong ngày
 
 
 
 Không nhìn tài liệu:
 
-\- Tự giải thích ERP 3–5 phút.
+- Tự giải thích ERP 3–5 phút.
 
-\- Giải thích được ERP Integration.
+- Giải thích được ERP Integration.
 
-\- Tự vẽ được sơ đồ ERP.
-
-
-
-\---
+- Tự vẽ được sơ đồ ERP.
 
 
 
-\## 0–15 phút — Baseline
+---
+
+
+
+## 0–15 phút — Baseline
 
 
 
@@ -1940,37 +1940,37 @@ Viết:
 
 Viết những gì mình biết về:
 
-\- ERP.
+- ERP.
 
-\- Module.
+- Module.
 
-\- Integration.
+- Integration.
 
-\- Finance.
+- Finance.
 
 
 
-\### Output
+### Output
 
 Baseline kiến thức trước khi học.
 
 
 
-\---
+---
 
 
 
-\## 15–50 phút — Action 1.1 + 1.2
+## 15–50 phút — Action 1.1 + 1.2
 
 
 
 Tìm hiểu:
 
-\- Trước ERP.
+- Trước ERP.
 
-\- Sau ERP.
+- Sau ERP.
 
-\- Bản chất ERP.
+- Bản chất ERP.
 
 
 
@@ -1978,35 +1978,35 @@ Chỉ tìm những thông tin phục vụ các câu hỏi:
 
 
 
-\- Vì sao doanh nghiệp cần ERP?
+- Vì sao doanh nghiệp cần ERP?
 
-\- ERP giải quyết vấn đề gì?
+- ERP giải quyết vấn đề gì?
 
-\- ERP khác phần mềm đơn lẻ như thế nào?
-
-
-
-\### Output
-
-\- Một case trước ERP / sau ERP.
-
-\- Một định nghĩa ERP bằng lời của mình.
+- ERP khác phần mềm đơn lẻ như thế nào?
 
 
 
-\---
+### Output
+
+- Một case trước ERP / sau ERP.
+
+- Một định nghĩa ERP bằng lời của mình.
 
 
 
-\## 50–60 phút — Nghỉ
+---
 
 
 
-\---
+## 50–60 phút — Nghỉ
 
 
 
-\## 60–95 phút — Action 1.3
+---
+
+
+
+## 60–95 phút — Action 1.3
 
 
 
@@ -2014,17 +2014,17 @@ Tìm hiểu:
 
 
 
-\- Sales.
+- Sales.
 
-\- Purchasing.
+- Purchasing.
 
-\- Inventory.
+- Inventory.
 
-\- Finance.
+- Finance.
 
-\- HR.
+- HR.
 
-\- Manufacturing.
+- Manufacturing.
 
 
 
@@ -2032,17 +2032,17 @@ Không đào sâu.
 
 
 
-\### Output
+### Output
 
 Bảng Module × Function.
 
 
 
-\---
+---
 
 
 
-\## 95–125 phút — Action 1.4
+## 95–125 phút — Action 1.4
 
 
 
@@ -2062,25 +2062,25 @@ Phân tích các module bị ảnh hưởng.
 
 
 
-\### Output
+### Output
 
 Hai case Integration.
 
 
 
-\---
+---
 
 
 
-\## 125–135 phút — Nghỉ
+## 125–135 phút — Nghỉ
 
 
 
-\---
+---
 
 
 
-\## 135–155 phút — Action 1.5
+## 135–155 phút — Action 1.5
 
 
 
@@ -2092,17 +2092,17 @@ Tự vẽ ERP Overview.
 
 
 
-\### Output
+### Output
 
 Một sơ đồ ERP.
 
 
 
-\---
+---
 
 
 
-\## 155–180 phút — Action 1.6
+## 155–180 phút — Action 1.6
 
 
 
@@ -2114,21 +2114,21 @@ Tự trả lời:
 
 
 
-1\. ERP là gì?
+1. ERP là gì?
 
-2\. Vì sao cần ERP?
+2. Vì sao cần ERP?
 
-3\. Các module chính?
+3. Các module chính?
 
-4\. Shared Data?
+4. Shared Data?
 
-5\. Integration?
+5. Integration?
 
-6\. Finance nằm ở đâu?
+6. Finance nằm ở đâu?
 
 
 
-\### Gate
+### Gate
 
 ERP ≥ 3/5.
 
@@ -2146,35 +2146,35 @@ Không học lại toàn bộ KR1.
 
 
 
-\---
+---
 
 
 
-\# 27/08 — KR2: FINANCE CORE — PHẦN 1
+# 27/08 — KR2: FINANCE CORE — PHẦN 1
 
 
 
-\## Mục tiêu thắng
+## Mục tiêu thắng
 
 
 
 Hiểu chắc:
 
-\- GL.
+- GL.
 
-\- AP.
+- AP.
 
-\- AR.
+- AR.
 
-\- Quan hệ giữa GL/AP/AR.
-
-
-
-\---
+- Quan hệ giữa GL/AP/AR.
 
 
 
-\## 0–15 phút — Recall KR1
+---
+
+
+
+## 0–15 phút — Recall KR1
 
 
 
@@ -2194,11 +2194,11 @@ ERP
 
 
 
-\---
+---
 
 
 
-\## 15–35 phút — Action 2.1
+## 15–35 phút — Action 2.1
 
 
 
@@ -2208,17 +2208,17 @@ Finance giải quyết vấn đề gì?
 
 
 
-\### Output
+### Output
 
 5–8 ý về Finance.
 
 
 
-\---
+---
 
 
 
-\## 35–85 phút — Action 2.2
+## 35–85 phút — Action 2.2
 
 
 
@@ -2238,35 +2238,35 @@ Transaction
 
 Bao gồm:
 
-\- GL.
+- GL.
 
-\- Chart of Accounts.
+- Chart of Accounts.
 
-\- Journal Entry.
+- Journal Entry.
 
-\- Debit/Credit cơ bản.
+- Debit/Credit cơ bản.
 
 
 
-\### Output
+### Output
 
 Tự giải thích được chuỗi trên.
 
 
 
-\---
+---
 
 
 
-\## 85–95 phút — Nghỉ
+## 85–95 phút — Nghỉ
 
 
 
-\---
+---
 
 
 
-\## 95–125 phút — Action 2.3
+## 95–125 phút — Action 2.3
 
 
 
@@ -2286,17 +2286,17 @@ Học AP từ case.
 
 
 
-\### Output
+### Output
 
 AP case.
 
 
 
-\---
+---
 
 
 
-\## 125–155 phút — Action 2.4
+## 125–155 phút — Action 2.4
 
 
 
@@ -2314,25 +2314,25 @@ Học AR từ case.
 
 
 
-\### Output
+### Output
 
 AR case + bảng AP vs AR.
 
 
 
-\---
+---
 
 
 
-\## 155–165 phút — Nghỉ
+## 155–165 phút — Nghỉ
 
 
 
-\---
+---
 
 
 
-\## 165–180 phút — Recall
+## 165–180 phút — Recall
 
 
 
@@ -2342,17 +2342,17 @@ AR case + bảng AP vs AR.
 
 Tự trả lời:
 
-\- GL là gì?
+- GL là gì?
 
-\- AP là gì?
+- AP là gì?
 
-\- AR là gì?
+- AR là gì?
 
-\- AP/AR liên quan GL thế nào?
+- AP/AR liên quan GL thế nào?
 
 
 
-\### Gate
+### Gate
 
 GL ≥ 3/5.
 
@@ -2362,11 +2362,11 @@ AR ≥ 3/5.
 
 
 
-\---
+---
 
 
 
-\# 28/08 — HOÀN THÀNH KR2 + KR3
+# 28/08 — HOÀN THÀNH KR2 + KR3
 
 
 
@@ -2376,15 +2376,15 @@ Khoảng 3–3.5 giờ.
 
 
 
-\---
+---
 
 
 
-\# PHẦN A — KR2
+# PHẦN A — KR2
 
 
 
-\## 0–20 phút — Recall
+## 0–20 phút — Recall
 
 
 
@@ -2402,11 +2402,11 @@ Xác định điểm yếu.
 
 
 
-\---
+---
 
 
 
-\## 20–45 phút — Action 2.5
+## 20–45 phút — Action 2.5
 
 
 
@@ -2420,45 +2420,45 @@ Mua Server 100 triệu.
 
 Học:
 
-\- Asset.
+- Asset.
 
-\- Acquisition Value.
+- Acquisition Value.
 
-\- Depreciation.
+- Depreciation.
 
-\- Book Value.
+- Book Value.
 
 
 
-\### Output
+### Output
 
 Asset case.
 
 
 
-\---
+---
 
 
 
-\## 45–70 phút — Action 2.6
+## 45–70 phút — Action 2.6
 
 
 
 Học:
 
-\- Cash In.
+- Cash In.
 
-\- Cash Out.
+- Cash Out.
 
-\- Bank.
+- Bank.
 
-\- Payment.
+- Payment.
 
-\- Reconciliation.
+- Reconciliation.
 
 
 
-\### Output
+### Output
 
 
 
@@ -2470,11 +2470,11 @@ AP / AR
 
 
 
-\---
+---
 
 
 
-\## 70–95 phút — Action 2.7
+## 70–95 phút — Action 2.7
 
 
 
@@ -2486,7 +2486,7 @@ Tự vẽ Finance Architecture.
 
 
 
-\### Output
+### Output
 
 
 
@@ -2500,41 +2500,41 @@ Cash ────┘
 
 
 
-\---
+---
 
 
 
-\## 95–110 phút — Action 2.8
+## 95–110 phút — Action 2.8
 
 
 
-Q\&A chéo Finance.
+Q&A chéo Finance.
 
 
 
-\### Gate
+### Gate
 
 Finance Core ≥ 3/5.
 
 
 
-\---
+---
 
 
 
-\# PHẦN B — KR3
+# PHẦN B — KR3
 
 
 
-\## 110–120 phút — Nghỉ
+## 110–120 phút — Nghỉ
 
 
 
-\---
+---
 
 
 
-\## 120–150 phút — Action 3.1
+## 120–150 phút — Action 3.1
 
 
 
@@ -2546,17 +2546,17 @@ Dựng P2P.
 
 
 
-\### Output
+### Output
 
 Sơ đồ P2P.
 
 
 
-\---
+---
 
 
 
-\## 150–180 phút — Action 3.2
+## 150–180 phút — Action 3.2
 
 
 
@@ -2568,17 +2568,17 @@ Dựng O2C.
 
 
 
-\### Output
+### Output
 
 Sơ đồ O2C.
 
 
 
-\---
+---
 
 
 
-\## 180–200 phút — Action 3.3 + 3.4
+## 180–200 phút — Action 3.3 + 3.4
 
 
 
@@ -2586,15 +2586,15 @@ Sơ đồ O2C.
 
 
 
-\- AP.
+- AP.
 
-\- AR.
+- AR.
 
-\- Cash.
+- Cash.
 
-\- GL.
+- GL.
 
-\- Finance touchpoints.
+- Finance touchpoints.
 
 
 
@@ -2610,17 +2610,17 @@ Sales ↔ Inventory ↔ Finance.
 
 
 
-\### Output
+### Output
 
 Hai sơ đồ Integration.
 
 
 
-\---
+---
 
 
 
-\## 200–215 phút — Action 3.5
+## 200–215 phút — Action 3.5
 
 
 
@@ -2644,17 +2644,17 @@ Mua
 
 
 
-\### Output
+### Output
 
 End-to-End ERP Case.
 
 
 
-\---
+---
 
 
 
-\## Nếu còn thời gian: 215–225 phút
+## Nếu còn thời gian: 215–225 phút
 
 
 
@@ -2664,13 +2664,13 @@ Không tài liệu.
 
 Vẽ lại:
 
-\- P2P.
+- P2P.
 
-\- O2C.
+- O2C.
 
 
 
-\### Gate
+### Gate
 
 P2P ≥ 3/5.
 
@@ -2680,11 +2680,11 @@ Integration ≥ 3/5.
 
 
 
-\---
+---
 
 
 
-\# 29/08 — KR4: MASTERY
+# 29/08 — KR4: MASTERY
 
 
 
@@ -2692,21 +2692,21 @@ Ngày này không học kiến thức mới.
 
 
 
-\---
+---
 
 
 
-\## 0–30 phút — Brain Dump
+## 0–30 phút — Brain Dump
 
 
 
 Không:
 
-\- Google.
+- Google.
 
-\- AI.
+- AI.
 
-\- Notes.
+- Notes.
 
 
 
@@ -2742,11 +2742,11 @@ Phần không nhớ:
 
 
 
-\---
+---
 
 
 
-\## 30–60 phút — Sơ đồ
+## 30–60 phút — Sơ đồ
 
 
 
@@ -2758,21 +2758,21 @@ Tự vẽ:
 
 
 
-1\. ERP Overview.
+1. ERP Overview.
 
-2\. Finance Architecture.
+2. Finance Architecture.
 
-3\. P2P.
+3. P2P.
 
-4\. O2C.
-
-
-
-\---
+4. O2C.
 
 
 
-\## 60–80 phút — Oral Test
+---
+
+
+
+## 60–80 phút — Oral Test
 
 
 
@@ -2796,11 +2796,11 @@ Có thể thu âm.
 
 
 
-\---
+---
 
 
 
-\## 80–110 phút — Q\&A
+## 80–110 phút — Q&A
 
 
 
@@ -2822,19 +2822,19 @@ sửa đúng phần đó.
 
 
 
-\---
+---
 
 
 
-\## 110–120 phút — Nghỉ
+## 110–120 phút — Nghỉ
 
 
 
-\---
+---
 
 
 
-\## 120–240 phút — Viết báo cáo
+## 120–240 phút — Viết báo cáo
 
 
 
@@ -2868,21 +2868,21 @@ Yêu cầu:
 
 
 
-\- ≥ 5 trang A4.
+- ≥ 5 trang A4.
 
-\- ≥ 3 sơ đồ.
+- ≥ 3 sơ đồ.
 
-\- Nội dung viết bằng cách hiểu của bản thân.
+- Nội dung viết bằng cách hiểu của bản thân.
 
 
 
 Nguồn chỉ được dùng để:
 
-\- kiểm tra thuật ngữ;
+- kiểm tra thuật ngữ;
 
-\- kiểm chứng thông tin;
+- kiểm chứng thông tin;
 
-\- sửa hiểu sai.
+- sửa hiểu sai.
 
 
 
@@ -2890,21 +2890,21 @@ Không tìm kiến thức mới.
 
 
 
-\---
+---
 
 
 
-\# 8. NGUYÊN TẮC THỰC THI
+# 8. NGUYÊN TẮC THỰC THI
 
 
 
-\## Nguyên tắc 1
+## Nguyên tắc 1
 
 KR quyết định Action.
 
 
 
-\## Nguyên tắc 2
+## Nguyên tắc 2
 
 Action quyết định nguồn.
 
@@ -2914,7 +2914,7 @@ Không để tài liệu quyết định mình phải học gì.
 
 
 
-\## Nguyên tắc 3
+## Nguyên tắc 3
 
 Thời gian của block không phải deadline hoàn thành tài liệu.
 
@@ -2944,7 +2944,7 @@ Mà nghĩa:
 
 
 
-\## Nguyên tắc 4
+## Nguyên tắc 4
 
 Nếu một nguồn không giúp hiểu sau một khoảng thời gian hợp lý:
 
@@ -2956,7 +2956,7 @@ Không cố hoàn thành nguồn.
 
 
 
-\## Nguyên tắc 5
+## Nguyên tắc 5
 
 Nếu gặp tiếng Anh không hiểu:
 
@@ -2968,7 +2968,7 @@ Không dành hàng chục phút dịch từng câu.
 
 
 
-\## Nguyên tắc 6
+## Nguyên tắc 6
 
 Học theo chu trình:
 
@@ -2992,7 +2992,7 @@ Học theo chu trình:
 
 
 
-\## Nguyên tắc 7
+## Nguyên tắc 7
 
 Không đánh giá tiến độ bằng:
 
@@ -3010,7 +3010,7 @@ Không đánh giá tiến độ bằng:
 
 
 
-\## Nguyên tắc 8
+## Nguyên tắc 8
 
 Mức hiểu:
 
@@ -3036,11 +3036,11 @@ Mức tối thiểu cho kiến thức CORE:
 
 
 
-\---
+---
 
 
 
-\# 9. BỨC TRANH TỔNG THỂ
+# 9. BỨC TRANH TỔNG THỂ
 
 
 
@@ -3078,7 +3078,7 @@ O
 
 │
 
-├── KR3 — Business Process \& Integration
+├── KR3 — Business Process & Integration
 
 │   ├── P2P
 
@@ -3098,17 +3098,17 @@ O
 
 &#x20;   ├── Oral Test
 
-&#x20;   ├── Q\&A
+&#x20;   ├── Q&A
 
 &#x20;   └── Report ≥ 5 A4
 
 
 
-\---
+---
 
 
 
-\# 10. PHÂN BỔ NGÀY
+# 10. PHÂN BỔ NGÀY
 
 
 
@@ -3134,15 +3134,15 @@ O
 
 29/08
 
-→ KR4 — Brain Dump + Diagram + Oral Test + Q\&A + Report
+→ KR4 — Brain Dump + Diagram + Oral Test + Q&A + Report
 
 
 
-\---
+---
 
 
 
-\# 11. ĐÍCH CUỐI CÙNG
+# 11. ĐÍCH CUỐI CÙNG
 
 
 
