@@ -1,1647 +1,1749 @@
-# OKRs NGHIÊN CỨU ERP & ERP FINANCE
-
-**Thời gian:** 26/08/2026 – 29/08/2026
+# OKRs — XÂY DỰNG ABC MINI ERP & HỌC ERP FINANCE QUA THỰC HÀNH
 
 ## 1. OBJECTIVE
 
 ### O
 
-> **Objective:** Đến ngày 29/08/2026, tôi thực sự hiểu ERP và hiểu sâu phân hệ Tài chính, đến mức có thể tự giải thích, phân tích, vẽ lại các quy trình và trao đổi tự nhiên khi có người bàn về chủ đề này.
+> **Objective:** Xây dựng một Mini ERP dạng web cho **ABC Computer** có thể mô phỏng các nghiệp vụ mua hàng, quản lý tồn kho, bán hàng và tài chính cơ bản; thông qua quá trình xây dựng sản phẩm, tôi có thể tự giải thích ERP, Finance, P2P, O2C, Integration, thiết kế ERD Level 3 và trình bày sản phẩm như một dự án thực tế.
 
-Mục tiêu không phải là học thuộc định nghĩa hay hoàn thành một khóa học cụ thể.
+Mục tiêu không còn là:
 
-Mục tiêu là kiến thức phải trở thành kiến thức của bản thân:
+> Học thật nhiều khái niệm ERP rồi cố ghi nhớ.
 
-- Có thể tự giải thích bằng lời của mình.
-- Có thể tự đưa ra ví dụ.
-- Có thể tự vẽ sơ đồ.
-- Có thể liên kết các khái niệm với nhau.
-- Có thể trả lời câu hỏi phát sinh.
-- Có thể nói liên tục về ERP Finance mà không phụ thuộc vào tài liệu.
-- Có thể tự viết báo cáo tối thiểu 5 trang A4.
+Mà là:
 
-## 2. KEY RESULTS
+> **Xây một hệ thống ERP nhỏ để hiểu ERP thông qua chính những nghiệp vụ và chức năng mình làm.**
 
-### KR1 — ERP Foundation
+Nguyên tắc chính:
 
-Không sử dụng tài liệu, tự giải thích rõ ràng được:
+- Làm tới đâu, học tới đó.
+- Chỉ học kiến thức khi nó cần cho chức năng đang xây.
+- Mỗi kiến thức phải gắn với một nghiệp vụ hoặc chức năng thật.
+- Mỗi Action phải tạo ra output cụ thể.
+- Không mở rộng sang thuật ngữ chưa cần.
+- Cuối cùng vừa hiểu ERP, vừa có một sản phẩm có thể demo.
 
-- ERP là gì.
-- Vì sao doanh nghiệp cần ERP.
-- Các phân hệ ERP chính.
-- Shared Data là gì.
-- ERP Integration là gì.
-- Các phân hệ liên kết với nhau như thế nào.
+---
 
-Đồng thời:
+# 2. SẢN PHẨM CUỐI CÙNG
 
-- Tự vẽ được một sơ đồ tổng quan ERP.
+## ABC Mini ERP
 
-#### Điều kiện đạt KR1
+ABC Computer là một công ty/cửa hàng giả định kinh doanh laptop.
 
-- Có thể nói về ERP khoảng 3–5 phút mà không nhìn tài liệu.
-- Có thể giải thích tại sao các phòng ban không nên hoạt động với dữ liệu riêng biệt.
-- Có thể giải thích một nghiệp vụ ở một phòng ban ảnh hưởng đến phòng ban khác như thế nào.
-- ERP ≥ 3/5.
-- ERP Integration ≥ 3/5.
+Mini ERP sẽ mô phỏng vòng kinh doanh cơ bản:
 
-### KR2 — Finance Core
-
-Tự giải thích và liên kết được các thành phần cốt lõi của ERP Finance:
-
-- General Ledger (GL).
-- Accounts Payable (AP).
-- Accounts Receivable (AR).
-- Asset Accounting.
-- Cash/Bank Management.
-- Chart of Accounts.
-- Journal Entry.
-
-Đồng thời:
-
-- Hiểu dữ liệu tài chính được tạo ra từ đâu.
-- Hiểu các thành phần Finance liên kết với nhau như thế nào.
-- Tự vẽ được sơ đồ cấu trúc Finance.
-
-#### Điều kiện đạt KR2
-
-Không chỉ biết:
-
-| Thuật ngữ | Cách hiểu ngắn |
-|---|---|
-| AP | Khoản phải trả |
-| AR | Khoản phải thu |
-| GL | Sổ cái |
-
-Mà phải giải thích được các câu hỏi kiểu:
-
-- AP khác GL như thế nào?
-- AR khác Cash như thế nào?
-- Khách chưa thanh toán thì AR có tồn tại không?
-- Khi doanh nghiệp thanh toán nhà cung cấp thì AP và Cash thay đổi thế nào?
-- Journal Entry liên quan đến GL như thế nào?
-- Tại sao doanh nghiệp cần Chart of Accounts?
-
-Mục tiêu:
-
-- GL ≥ 3/5.
-- AP ≥ 3/5.
-- AR ≥ 3/5.
-- Finance Core ≥ 3/5.
-
-### KR3 — Business Process & Integration
-
-Không nhìn tài liệu, tự trình bày và vẽ được:
-
-#### Procure-to-Pay (P2P)
-
-Từ khi doanh nghiệp phát sinh nhu cầu mua cho đến khi thanh toán nhà cung cấp.
-
-#### Order-to-Cash (O2C)
-
-Từ khi khách hàng đặt hàng cho đến khi doanh nghiệp nhận được tiền.
-
-Đồng thời:
-
-- Xác định Finance xuất hiện tại những bước nào.
-- Giải thích Finance tích hợp với Purchasing.
-- Giải thích Finance tích hợp với Sales.
-- Giải thích Finance tích hợp với Inventory.
-- Hiểu AP, AR, Cash và GL xuất hiện ở đâu trong các business process.
-
-#### Điều kiện đạt KR3
-
-- Tự vẽ P2P không nhìn tài liệu.
-- Tự vẽ O2C không nhìn tài liệu.
-- Tự kể được một case mua hàng end-to-end.
-- Tự kể được một case bán hàng end-to-end.
-- P2P ≥ 3/5.
-- O2C ≥ 3/5.
-- Integration ≥ 3/5.
-
-### KR4 — Mastery Output
-
-Đến ngày 29/08:
-
-- Tự Brain Dump kiến thức ERP Finance.
-- Tự vẽ ít nhất 3 sơ đồ.
-- Tự nói tối thiểu 10 phút về ERP Finance.
-- Trả lời được các câu hỏi kiểm tra ngẫu nhiên.
-- Tự hoàn thành báo cáo tối thiểu 5 trang A4.
-- Nội dung báo cáo chủ yếu được viết từ cách hiểu của bản thân.
-- Không copy-paste từ Google hoặc AI.
-
-Các sơ đồ tối thiểu:
-
-1. ERP Overview.
-2. Finance Architecture.
-3. P2P và/hoặc O2C.
-
-## 3. KIẾN THỨC CẦN BIẾT ĐỂ ĐẠT TỪNG KR
-
-### KR1 — ERP FOUNDATION
-
-Cần biết:
-
-1. ERP là gì.
-2. Enterprise là gì.
-3. Resource là gì.
-4. Planning trong ERP mang ý nghĩa gì.
-5. Doanh nghiệp gặp vấn đề gì khi chưa có ERP.
-6. ERP giải quyết các vấn đề đó như thế nào.
-7. Các phân hệ ERP chính:
-
-   - Sales.
-   - Purchasing / Procurement.
-   - Inventory.
-   - Finance.
-   - HR.
-   - Manufacturing.
-
-8. Shared Data là gì.
-9. Data Silos là gì ở mức khái niệm.
-10. ERP Integration là gì.
-11. Vì sao các module không hoạt động độc lập.
-12. Một nghiệp vụ có thể ảnh hưởng nhiều bộ phận như thế nào.
-13. Finance nằm ở đâu trong ERP.
-
-### KR2 — FINANCE CORE
-
-Cần biết:
-
-#### Finance Overview
-
-- Finance trong ERP quản lý gì.
-- Finance nhận dữ liệu từ đâu.
-- Finance đóng vai trò gì với toàn doanh nghiệp.
-
-#### General Ledger
-
-- Account.
-- General Ledger.
-- Chart of Accounts.
-- Journal Entry.
-- Debit/Credit ở mức ý nghĩa cơ bản.
-- Business Transaction tạo ra dữ liệu kế toán như thế nào.
-
-Chuỗi cần hiểu:
+### Luồng mua hàng
 
 ```text
-Business Transaction
-        ↓
-Journal Entry
-        ↓
-Account
-        ↓
-General Ledger
-```
-
-#### Accounts Payable
-
-- Vendor.
-- Vendor Invoice.
-- Khoản phải trả.
-- Payment.
-- AP liên kết với GL như thế nào.
-
-#### Accounts Receivable
-
-- Customer.
-- Customer Invoice.
-- Khoản phải thu.
-- Customer Payment.
-- AR liên kết với GL như thế nào.
-
-#### Asset Accounting
-
-- Fixed Asset.
-- Acquisition Value.
-- Depreciation.
-- Book Value.
-
-Không cần đào sâu công thức khấu hao.
-
-#### Cash/Bank Management
-
-- Cash In.
-- Cash Out.
-- Bank Account.
-- Payment.
-- Bank Reconciliation ở mức khái niệm.
-
-#### Finance Architecture
-
-Phải hiểu quan hệ tổng quát:
-
-```text
-AP ──────┐
-AR ──────┤
-Asset ───┼──→ GL ───→ Financial Reporting
-Cash ────┘
-```
-
-### KR3 — BUSINESS PROCESS & INTEGRATION
-
-#### Procure-to-Pay
-
-Cần hiểu:
-
-```text
-Need
-  ↓
-Purchase Requisition
-  ↓
+Supplier
+   ↓
 Purchase Order
-  ↓
+   ↓
 Goods Receipt
-  ↓
+   ↓
+Inventory
+   ↓
 Vendor Invoice
-  ↓
-Accounts Payable (AP)
-  ↓
-Payment
-  ↓
-General Ledger (GL)
+   ↓
+Accounts Payable
+   ↓
+Vendor Payment
 ```
 
-Tại mỗi bước phải biết:
-
-- Bước đó có ý nghĩa gì.
-- Bộ phận/module nào tham gia.
-- Finance đã tham gia chưa.
-- Dữ liệu gì được tạo ra.
-
-#### Order-to-Cash
-
-Cần hiểu:
-
-```text
-Customer Order
-  ↓
-Sales Order
-  ↓
-Delivery
-  ↓
-Customer Invoice
-  ↓
-Accounts Receivable (AR)
-  ↓
-Payment
-  ↓
-General Ledger (GL)
-```
-
-Tại mỗi bước phải biết:
-
-- Bước đó có ý nghĩa gì.
-- Module nào tham gia.
-- Finance xuất hiện ở đâu.
-
-#### Integration
-
-Hiểu bằng quy trình thực tế:
-
-```text
-Purchasing ↔ Inventory ↔ Finance
-```
-
-```text
-Sales ↔ Inventory ↔ Finance
-```
-
-Không học ERP Integration chỉ như một định nghĩa.
-
-## 4. ACTIONS CỤ THỂ
-
-### KR1 — ERP FOUNDATION
-
-#### Action 1.1 — Xây bức tranh trước ERP và sau ERP
-
-Tự trả lời:
-
-- Doanh nghiệp có những phòng ban nào?
-- Nếu Sales, Kho, Purchasing, Finance mỗi phòng giữ dữ liệu riêng thì điều gì xảy ra?
-- Có thể xảy ra dữ liệu trùng lặp không?
-- Có thể xảy ra dữ liệu không đồng nhất không?
-- ERP giải quyết vấn đề đó như thế nào?
-
-**Output:**
-Tự tạo một ví dụ:
-
-> Doanh nghiệp trước ERP
-
-so với:
-
-"Doanh nghiệp sau ERP".
-
-#### Action 1.2 — Hiểu ERP bằng bản chất
-
-Sau khi tìm hiểu:
-
-Đóng tài liệu.
-
-Tự hoàn thành:
-
-> Theo cách tôi hiểu, ERP là...
-
-Sau đó tự trả lời:
-
-- ERP quản lý cái gì?
-- Vì sao gọi là Enterprise Resource Planning?
-- ERP khác một phần mềm đơn lẻ ở đâu?
-
-**Output:**
-Tự nói 2–3 phút về ERP.
-
-#### Action 1.3 — Hiểu các phân hệ chính
-
-Tìm hiểu ở mức cơ bản:
-
-- Sales.
-- Purchasing / Procurement.
-- Inventory.
-- Finance.
-- HR.
-- Manufacturing.
-
-Không đào sâu.
-
-Chỉ cần trả lời:
-
-> Module này chịu trách nhiệm quản lý phần nào của doanh nghiệp?
-
-**Output:**
-Tạo bảng:
-
-| Module | Chức năng |
-
-|---|---|
-
-| Sales | |
-
-| Purchasing | |
-
-| Inventory | |
-
-| Finance | |
-
-| HR | |
-
-| Manufacturing | |
-
-#### Action 1.4 — Hiểu Shared Data và Integration
-
-Case 1:
-
-Khách hàng mua một chiếc laptop.
-
-Tự phân tích:
-
-- Sales biết gì?
-- Inventory thay đổi gì?
-- Finance nhận được thông tin gì?
-
-Case 2:
-
-Công ty mua 20 laptop từ nhà cung cấp.
-
-Tự phân tích:
-
-- Purchasing làm gì?
-- Inventory thay đổi gì?
-- Finance bị ảnh hưởng như thế nào?
-
-**Output:**
-Hai ví dụ cho thấy một nghiệp vụ có thể tác động nhiều module.
-
-#### Action 1.5 — Tự vẽ ERP
-
-Không nhìn tài liệu.
-
-Tự vẽ:
-
-             ```text
-                 ERP
-                  │
-      ┌───────────┼───────────┐
-      │           │           │
-    Sales     Inventory    Finance
-      │           │           │
-     ...         ...         ...
-```
-
-**Output:**
-Một sơ đồ ERP do chính mình vẽ.
-
-#### Action 1.6 — Kiểm tra KR1
-
-Đóng toàn bộ tài liệu.
-
-Tự trả lời:
-
-1. ERP là gì?
-2. Vì sao doanh nghiệp cần ERP?
-3. ERP gồm những module chính nào?
-4. Shared Data là gì?
-5. ERP Integration là gì?
-6. Finance nằm ở đâu trong ERP?
-
-Câu nào không trả lời được:
-
-→ quay lại đúng phần đó.
-
-Không học lại toàn bộ KR1.
-
-### KR2 — FINANCE CORE
-
-#### Action 2.1 — Hiểu Finance giải quyết vấn đề gì
-
-Trước khi học GL/AP/AR, tự tìm hiểu:
-
-Finance cần trả lời những câu hỏi nào?
-
-Ví dụ:
-
-- Doanh nghiệp đang có bao nhiêu tiền?
-- Ai đang nợ doanh nghiệp?
-- Doanh nghiệp đang nợ ai?
-- Doanh nghiệp sở hữu những tài sản nào?
-- Giá trị tài sản còn bao nhiêu?
-- Những giao dịch tài chính nào đã xảy ra?
-- Cuối kỳ tình hình tài chính của doanh nghiệp thế nào?
-
-**Output:**
-5–8 ý tự mô tả vai trò của Finance.
-
-#### Action 2.2 — Học GL trước
-
-Tìm hiểu:
-
-- Account.
-- Chart of Accounts.
-- Debit/Credit.
-- Journal Entry.
-- General Ledger.
-
-Tập trung hiểu chuỗi:
-
-```text
-Business Transaction
-        ↓
-Journal Entry
-        ↓
-Account
-        ↓
-General Ledger
-```
-
-**Output:**
-Tự giải thích chuỗi trên bằng lời của mình.
-
-#### Action 2.3 — Học AP bằng case
-
-Case:
-
-> Công ty mua 20 laptop, đã nhận hóa đơn nhưng chưa thanh toán.
-
-Tìm hiểu:
-
-```text
-Vendor
-  ↓
-Vendor Invoice
-  ↓
-Accounts Payable (AP)
-  ↓
-Payment
-  ↓
-General Ledger (GL)
-```
-
-Tự trả lời:
-
-- AP xuất hiện khi nào?
-- Tại sao đây là khoản phải trả?
-- Khi thanh toán thì chuyện gì xảy ra?
-- AP liên quan tới GL như thế nào?
-
-**Output:**
-Tự kể hoàn chỉnh case AP.
-
-#### Action 2.4 — Học AR bằng case
-
-Case:
-
-> Công ty bán 5 laptop, khách đã nhận hàng nhưng chưa thanh toán.
-
-Tìm hiểu:
+### Luồng bán hàng
 
 ```text
 Customer
-  ↓
-Customer Invoice
-  ↓
-Accounts Receivable (AR)
-  ↓
-Payment
-  ↓
-General Ledger (GL)
-```
-
-Sau đó tự so sánh:
-
-AP vs AR.
-
-**Output:**
-- Một case AR hoàn chỉnh.
-- Một bảng so sánh AP và AR.
-
-#### Action 2.5 — Asset Accounting
-
-Case:
-
-> Công ty mua một máy chủ trị giá 100 triệu.
-
-Tìm hiểu:
-
-- Asset.
-- Acquisition Value.
-- Depreciation.
-- Book Value.
-
-Không cần học sâu công thức kế toán.
-
-**Output:**
-Tự giải thích vòng đời tài sản bằng case máy chủ.
-
-#### Action 2.6 — Cash/Bank Management
-
-Tự tìm hiểu:
-
-- Tiền của doanh nghiệp thực sự nằm ở đâu?
-- Customer Payment đi đâu?
-- Vendor Payment lấy tiền từ đâu?
-- Bank Reconciliation dùng để làm gì?
-
-**Output:**
-Tự giải thích:
-
-```text
-AP / AR
    ↓
-Payment
-   ↓
-Bank
-```
-
-#### Action 2.7 — Nối toàn bộ Finance
-
-Không tìm kiến thức mới.
-
-Từ những gì đã học, tự vẽ:
-
-```text
-AP ──────┐
-AR ──────┤
-Asset ───┼──→ GL ───→ Financial Reporting
-Cash ────┘
-```
-
-Sau đó giải thích:
-
-> Tại sao tôi nối chúng như thế này?
-
-**Output:**
-Finance Architecture.
-
-#### Action 2.8 — Q&A chéo KR2
-
-Không hỏi lại định nghĩa đơn giản.
-
-Tự trả lời:
-
-- AP khác GL như thế nào?
-- AR khác Cash như thế nào?
-- Khách chưa trả tiền thì AR đã tồn tại chưa?
-- Thanh toán vendor thì AP và Cash thay đổi thế nào?
-- Journal Entry liên quan GL như thế nào?
-- Vì sao cần Chart of Accounts?
-- Asset Accounting liên quan Finance như thế nào?
-
-### KR3 — BUSINESS PROCESS & INTEGRATION
-
-#### Action 3.1 — Xây P2P bằng câu chuyện
-
-Case:
-
-> Công ty cần mua 20 laptop.
-
-Tự xây:
-
-```text
-Need
-  ↓
-Purchase Requisition
-  ↓
-Purchase Order
-  ↓
-Goods Receipt
-  ↓
-Vendor Invoice
-  ↓
-Accounts Payable (AP)
-  ↓
-Payment
-  ↓
-General Ledger (GL)
-```
-
-Ở từng bước ghi:
-
-- Bước này làm gì?
-- Module nào tham gia?
-
-**Output:**
-Sơ đồ P2P có:
-
-- Process Step.
-- Module.
-
-#### Action 3.2 — Xây O2C bằng câu chuyện
-
-Case:
-
-> Công ty bán laptop cho khách hàng doanh nghiệp.
-
-Tự xây:
-
-```text
-Customer Order
-  ↓
 Sales Order
-  ↓
+   ↓
 Delivery
-  ↓
+   ↓
+Inventory
+   ↓
 Customer Invoice
-  ↓
-Accounts Receivable (AR)
-  ↓
-Payment
-  ↓
-General Ledger (GL)
+   ↓
+Accounts Receivable
+   ↓
+Customer Payment
 ```
 
-**Output:**
-Sơ đồ O2C có:
-
-- Process Step.
-- Module.
-
-#### Action 3.3 — Xác định Finance Touchpoints
-
-Trên P2P và O2C:
-
-Đánh dấu:
-
-- Finance bắt đầu xuất hiện khi nào?
-- AP xuất hiện khi nào?
-- AR xuất hiện khi nào?
-- Cash thay đổi khi nào?
-- GL nhận dữ liệu khi nào?
-
-**Output:**
-Hai sơ đồ có đánh dấu các Finance Touchpoints.
-
-#### Action 3.4 — Hiểu Integration qua Process
-
-Dùng chính P2P và O2C để giải thích:
+### Finance Integration
 
 ```text
-Purchasing ↔ Inventory ↔ Finance
+Purchasing ──┐
+Inventory ───┤
+Sales ───────┼──→ Finance
+             │
+             ├── AP
+             ├── AR
+             ├── Cash/Bank
+             └── GL cơ bản
 ```
 
-```text
-Sales ↔ Inventory ↔ Finance
-```
+---
 
-**Output:**
-Hai ví dụ Integration bằng business process thật.
+## Phạm vi ABC Mini ERP V1
 
-#### Action 3.5 — End-to-End Case
+Sản phẩm V1 là:
 
-Tạo công ty giả định:
+> **ERP học tập / prototype có nghiệp vụ thực tế.**
 
-ABC Computer.
+Không đặt mục tiêu trở thành phần mềm kế toán hoàn chỉnh cho doanh nghiệp thật.
 
-ABC Computer:
+### V1 tập trung vào
 
-1. Cần mua laptop.
-2. Mua từ nhà cung cấp.
-3. Nhập kho.
-4. Nhận invoice.
-5. Thanh toán vendor.
-6. Bán laptop cho khách.
-7. Giao hàng.
-8. Xuất invoice.
-9. Khách thanh toán.
+- Supplier.
+- Customer.
+- Product.
+- Purchasing.
+- Inventory.
+- Sales.
+- Accounts Payable.
+- Accounts Receivable.
+- Payment.
+- Cash/Bank cơ bản.
+- General Ledger cơ bản.
+- Dashboard.
+- ERD Level 3.
 
-**Output:**
-Một câu chuyện ERP end-to-end từ Purchasing → Inventory → Finance → Sales → Finance.
+### Chưa đào sâu
 
-#### Action 3.6 — Kiểm tra KR3
+- Thuế.
+- Payroll.
+- Manufacturing.
+- Kế toán giá thành.
+- Chuẩn kế toán chuyên sâu.
+- Phân quyền phức tạp.
+- Workflow phê duyệt nhiều cấp.
+- Consolidation.
+- Các chức năng ERP Enterprise nâng cao.
 
-Không nhìn tài liệu.
+---
 
-Lấy giấy trắng:
+# 3. KEY RESULTS
 
-- Vẽ P2P.
-- Vẽ O2C.
-- Ghi module tương ứng.
-- Chỉ ra Finance Touchpoints.
-- Giải thích Integration.
+# KR1 — ERP FOUNDATION ✅
 
-### KR4 — MASTERY
+## Trạng thái
 
-#### Action 4.1 — Brain Dump
+**Đã hoàn thành.**
 
-Không Google.
+Tôi có thể tự giải thích:
 
-Không AI.
+- ERP là gì.
+- Vì sao doanh nghiệp cần ERP.
+- Các module ERP chính.
+- Shared Data là gì.
+- Data Silos ở mức khái niệm.
+- ERP Integration là gì.
+- Vì sao các module không hoạt động độc lập.
+- Một nghiệp vụ có thể ảnh hưởng nhiều module.
+- Finance nằm ở đâu trong ERP.
 
-Không Notes.
+## Điều kiện đạt KR1
 
-Viết tất cả những gì nhớ về:
+- [x] ERP ≥ 3/5.
+- [x] ERP Integration ≥ 3/5.
+- [x] Tự giải thích ERP bằng lời của mình.
+- [x] Có ví dụ doanh nghiệp trước ERP / sau ERP.
+- [x] Có ví dụ Integration.
+- [x] Có ERP Overview Diagram.
+- [x] Vượt qua Q&A KR1.
 
-- ERP.
-- Integration.
-- Finance.
-- GL.
-- AP.
-- AR.
-- Asset.
-- Cash.
-- P2P.
-- O2C.
+---
 
-Phần nào không nhớ:
+# KR2 — FINANCE CORE ✅
 
-→ đánh dấu.
+## Trạng thái
 
-Không tra ngay.
+**Đã hoàn thành ở mức nền tảng.**
 
-#### Action 4.2 — Tự vẽ sơ đồ
+Tôi đã hiểu:
 
-Không tài liệu.
+- Finance Overview.
+- Business Transaction.
+- Account.
+- Chart of Accounts.
+- Journal Entry.
+- Debit/Credit ở mức cơ bản.
+- General Ledger.
+- Accounts Payable.
+- Accounts Receivable.
+- Asset Accounting.
+- Cash/Bank Management.
+- Bank Reconciliation.
+- Finance Architecture.
 
-Ít nhất:
+## Điều kiện đạt KR2
 
-1. ERP Overview.
-2. Finance Architecture.
-3. P2P.
-4. O2C.
+- [x] GL ≥ 3/5.
+- [x] AP ≥ 3/5.
+- [x] AR ≥ 3/5.
+- [x] Finance Core ≥ 3/5.
+- [x] Có case AP.
+- [x] Có case AR.
+- [x] Có bảng AP vs AR.
+- [x] Có case Asset Accounting.
+- [x] Có Finance Architecture.
+- [x] Vượt qua Q&A chéo KR2.
+- [x] Đã kiểm tra lại các kiến thức cốt lõi với nguồn độc lập.
 
-Tối thiểu 3 sơ đồ được đưa vào báo cáo.
+> Từ KR3 trở đi, không học lại KR2 từ đầu. Khi sản phẩm gặp AP, AR, GL, Cash/Bank... thì quay lại dùng kiến thức đã học.
 
-#### Action 4.3 — Oral Test
+---
 
-Không chuẩn bị script.
+# KR3 — BUILD CORE ERP
 
-Nói tối thiểu 10 phút theo luồng:
+## Mục tiêu KR3
 
-```text
-ERP
- ↓
-Finance
- ↓
-GL / AP / AR
- ↓
-P2P / O2C
- ↓
-Integration
-```
+> Xây được luồng nghiệp vụ lõi của ABC Mini ERP và hiểu từng khái niệm ERP thông qua chính chức năng đang xây.
 
-Có thể tự thu âm để nghe lại.
+KR3 gồm:
 
-#### Action 4.4 — Q&A
+1. Chốt bài toán.
+2. Khởi tạo project.
+3. Master Data.
+4. Purchasing.
+5. Inventory.
+6. Vendor Invoice & AP.
+7. Vendor Payment.
+8. Sales.
+9. Delivery.
+10. Customer Invoice & AR.
+11. Customer Payment.
+12. End-to-End Test.
 
-Yêu cầu ChatGPT:
+## Điều kiện đạt KR3
 
-> Kiểm tra KR4 ERP Finance cho tôi.
+- [ ] Có web app chạy được.
+- [ ] Có PostgreSQL database.
+- [ ] Có Supplier.
+- [ ] Có Customer.
+- [ ] Có Product.
+- [ ] Tạo được Purchase Order.
+- [ ] Nhận hàng và Inventory tăng.
+- [ ] Tạo được Vendor Invoice.
+- [ ] Xem được AP.
+- [ ] Ghi nhận được Vendor Payment.
+- [ ] Tạo được Sales Order.
+- [ ] Delivery làm Inventory giảm.
+- [ ] Tạo được Customer Invoice.
+- [ ] Xem được AR.
+- [ ] Ghi nhận được Customer Payment.
+- [ ] Chạy được một case end-to-end.
+- [ ] Tự giải thích được tại sao từng chức năng tồn tại.
 
-ChatGPT đặt câu hỏi ngẫu nhiên.
+---
 
-Không theo thứ tự bài học.
+# KR4 — INTEGRATION & DELIVERABLES
+
+## Mục tiêu KR4
+
+> Kết nối toàn bộ Mini ERP, hoàn thiện phần Finance, ERD, báo cáo và demo sản phẩm.
+
+KR4 gồm:
+
+1. Finance Integration.
+2. General Ledger cơ bản.
+3. Dashboard.
+4. ERD Level 3.
+5. Integration Test.
+6. Brain Dump.
+7. Báo cáo ≥ 5 trang A4.
+8. Slide Demo.
+9. Final Demo.
+10. Final Q&A.
+
+## Điều kiện đạt KR4
+
+- [ ] Có luồng Purchasing → Inventory → Finance.
+- [ ] Có luồng Sales → Inventory → Finance.
+- [ ] Có GL hoặc Accounting Transactions View cơ bản.
+- [ ] Có Dashboard.
+- [ ] Có ERD Level 3.
+- [ ] Tự phân tích được ERD.
+- [ ] Có tối thiểu 3 sơ đồ tự vẽ.
+- [ ] Có báo cáo ≥ 5 trang A4.
+- [ ] Có slide demo.
+- [ ] Demo được sản phẩm end-to-end.
+- [ ] Có thể tự trình bày ERP Finance và Mini ERP mà không phụ thuộc hoàn toàn vào notes.
+
+---
+
+# 4. PHƯƠNG PHÁP HỌC MỚI
+
+## Nguyên tắc 1 — Làm tới đâu, học tới đó
+
+Không học trước một danh sách dài thuật ngữ.
 
 Ví dụ:
 
-- Công ty nhận Vendor Invoice nhưng chưa thanh toán thì Finance xảy ra chuyện gì?
-- AP khác GL thế nào?
-- P2P có phải toàn bộ đều thuộc Finance không?
-- Sales và Finance kết nối ở đâu?
-- Customer chưa thanh toán thì AR và Cash thế nào?
-- Tại sao ERP Integration quan trọng?
+```text
+Đang xây Purchase Order
+        ↓
+Gặp Purchase Order
+        ↓
+Tìm hiểu Purchase Order là gì
+        ↓
+Hiểu tại sao cần nó
+        ↓
+Tiếp tục xây chức năng
+```
 
-Sai câu nào:
+---
 
-→ chỉ sửa lỗ hổng đó.
+## Nguyên tắc 2 — Action phải tạo ra sản phẩm
 
-#### Action 4.5 — Viết báo cáo
+Không dùng Action kiểu:
 
-Chỉ viết sau khi Brain Dump + Q&A tương đối ổn.
+> Đọc tài liệu Purchasing trong 45 phút.
 
-Yêu cầu:
+Thay bằng:
 
-- Tối thiểu 5 trang A4.
-- Tối thiểu 3 sơ đồ.
-- Viết bằng cách hiểu của bản thân.
-- Không copy-paste Google/AI.
-- Nguồn chỉ được mở để kiểm chứng điều không chắc.
+> Tạo được chức năng Create Purchase Order.
 
-## 5. NGUỒN HỌC
+Sau khi cần kiến thức nào thì tìm hiểu đúng kiến thức đó.
 
-## Nguyên tắc chọn nguồn
+---
 
-Action quyết định nguồn.
+## Nguyên tắc 3 — Không học thuật ngữ chưa cần
 
-Không để một course hoặc vendor dẫn dắt roadmap.
+Nếu chức năng hiện tại chưa cần một khái niệm thì chưa học.
 
-Quy trình:
+Ví dụ chưa cần:
 
-Action
-
-→ Câu hỏi cần trả lời
-
-→ Nguồn ngắn nhất đủ trả lời
-
-→ Đóng nguồn
-
-→ Tự giải thích
-
-→ Kiểm tra lại nếu cần
-
-Không có mục tiêu:
-
-- học SAP;
-- học Oracle;
-- học Odoo.
-
-SAP, Oracle, Microsoft, Odoo chỉ là các ví dụ hoặc nguồn tham khảo về ERP.
-
-### KR1 — ERP Foundation
-
-#### Nguồn chính
-
-Microsoft ERP Overview / Dynamics ERP resources.
-
-Dùng để tìm hiểu:
-
-- ERP là gì.
-- Centralized Data.
-- Data Silos.
-- Cross-department Integration.
-- Các business functions.
-
-Không cần học cách sử dụng Microsoft Dynamics.
-
-### KR2 — Finance Core
-
-#### Finance Overview
-
-Odoo Accounting Documentation.
-
-Dùng để nhìn tổng quan các vùng:
-
-- Invoice.
-- Vendor Bill.
-- Payment.
-- Bank.
-- Asset.
-- Reports.
-
-#### General Ledger
-
-Microsoft Learn — General Ledger.
-
-Dùng cho:
-
-- GL.
-- Account.
-- Chart of Accounts.
-- Debit/Credit.
-
-#### Journal Entry
-
-Microsoft Learn + Odoo Accounting.
-
-#### AP
-
-Odoo — Vendor Bills.
-
-#### AR
-
-Odoo — Customer Invoices.
-
-#### Asset Accounting
-
-Odoo — Assets.
-
-#### Cash/Bank
-
-Odoo — Bank and Cash / Bank Reconciliation.
-
-### KR3 — Business Process
-
-#### P2P
-
-Dùng:
-
-- Odoo Purchase.
-- Odoo Vendor Bills.
-
-Mục đích:
-
-Purchase Order
-
-→ Receipt
-
-→ Vendor Bill
-
-→ Payment.
-
-#### O2C
-
-Dùng:
-
-- Odoo Sales / Customer Invoices.
-
-Mục đích:
-
-Sales
-
-→ Delivery
-
-→ Customer Invoice
-
-→ Customer Payment.
-
-#### Integration
-
-Không cần học thêm một tài liệu riêng.
-
-Dùng chính:
-
-- P2P.
-- O2C.
-- ERP Overview.
-
-để tự suy ra Integration.
-
-## KR4
-
-Không sử dụng nguồn học mới.
-
-Chỉ dùng nguồn cũ để kiểm chứng nếu không chắc.
-
-## 6. CÁCH XỬ LÝ NGUỒN TIẾNG ANH
-
-Không cố dịch toàn bộ tài liệu.
-
-Quy trình:
-
-1. Mở đúng phần cần học.
-2. Đọc một đoạn ngắn.
-3. Nếu hiểu → tiếp tục.
-4. Nếu không hiểu → copy đoạn đó gửi ChatGPT.
-5. Yêu cầu giải thích bằng tiếng Việt.
-6. Đóng phần giải thích.
-7. Tự diễn đạt lại bằng lời của mình.
-8. Ghi thuật ngữ Anh + cách hiểu tiếng Việt.
-
-Không biến việc nghiên cứu ERP thành việc luyện tiếng Anh.
-
-## 7. LỊCH 26–29/08/2026
-
-### 26/08 — KR1: ERP FOUNDATION
-
-#### Mục tiêu thắng trong ngày
-
-Không nhìn tài liệu:
-
-- Tự giải thích ERP 3–5 phút.
-- Giải thích được ERP Integration.
-- Tự vẽ được sơ đồ ERP.
-
-#### 0–15 phút — Baseline
-
-Không tra cứu.
-
-Viết:
-
-> Theo hiểu biết hiện tại của tôi, ERP là...
-
-Viết những gì mình biết về:
-
-- ERP.
-- Module.
-- Integration.
-- Finance.
-
-**Output:**
-Baseline kiến thức trước khi học.
-
-#### 15–50 phút — Action 1.1 + 1.2
-
-Tìm hiểu:
-
-- Trước ERP.
-- Sau ERP.
-- Bản chất ERP.
-
-Chỉ tìm những thông tin phục vụ các câu hỏi:
-
-- Vì sao doanh nghiệp cần ERP?
-- ERP giải quyết vấn đề gì?
-- ERP khác phần mềm đơn lẻ như thế nào?
-
-**Output:**
-- Một case trước ERP / sau ERP.
-- Một định nghĩa ERP bằng lời của mình.
-
-#### 50–60 phút — Nghỉ
-
-#### 60–95 phút — Action 1.3
-
-Tìm hiểu:
-
-- Sales.
-- Purchasing.
-- Inventory.
-- Finance.
-- HR.
+- Purchase Requisition.
+- Outstanding Payment.
+- Accrual.
+- Tax Accounting.
+- Advanced Posting.
 - Manufacturing.
 
-Không đào sâu.
+Gặp khi nào thì học khi đó.
 
-**Output:**
-Bảng Module × Function.
+---
 
-#### 95–125 phút — Action 1.4
+## Nguyên tắc 4 — Mỗi chức năng phải trả lời được 7 câu
 
-Case 1:
+Khi xây một chức năng, phải hiểu:
 
-Bán một laptop.
+1. Người dùng đang muốn làm gì?
+2. Dữ liệu nào cần lưu?
+3. Module nào chịu trách nhiệm?
+4. Trạng thái trước nghiệp vụ là gì?
+5. Trạng thái sau nghiệp vụ thay đổi thế nào?
+6. Module khác có bị ảnh hưởng không?
+7. Tại sao chức năng này tồn tại trong ERP?
 
-Case 2:
+---
+
+## Nguyên tắc 5 — Không copy code mà không hiểu
+
+Quy trình:
+
+```text
+Hiểu yêu cầu
+    ↓
+Tự suy nghĩ cách làm
+    ↓
+Viết code / được hướng dẫn
+    ↓
+Chạy thử
+    ↓
+Kiểm tra kết quả
+    ↓
+Tự giải thích code
+```
+
+Nếu không giải thích được:
+
+- Input là gì?
+- Code xử lý gì?
+- Output là gì?
+- Vì sao cần đoạn code?
+
+thì Action chưa hoàn thành.
+
+---
+
+## Nguyên tắc 6 — Không làm project quá lớn
 
-Mua 20 laptop.
+Ưu tiên:
+
+```text
+Nghiệp vụ đúng
+    ↓
+Database đúng
+    ↓
+Các module liên kết
+    ↓
+Chức năng chạy
+    ↓
+Demo được
+```
+
+Sau đó mới quan tâm:
+
+- UI đẹp.
+- Animation.
+- Authentication nâng cao.
+- Nhiều role.
+- Tính năng phụ.
+
+---
+
+## Nguyên tắc 7 — Kiểm chứng khi không chắc
+
+Nguồn dùng để:
 
-Phân tích các module bị ảnh hưởng.
+- xác minh thuật ngữ;
+- xác minh nghiệp vụ;
+- kiểm tra điểm chưa chắc;
+- tránh tự suy diễn sai.
 
-**Output:**
-Hai case Integration.
+Không để nguồn kéo roadmap sang những kiến thức ngoài scope.
 
-#### 125–135 phút — Nghỉ
+---
 
-#### 135–155 phút — Action 1.5
+# 5. CÔNG NGHỆ DỰ KIẾN
 
-Đóng toàn bộ tài liệu.
+| Thành phần | Công nghệ |
+|---|---|
+| Backend | Python + FastAPI |
+| ORM | SQLAlchemy |
+| Validation | Pydantic |
+| Database | PostgreSQL |
+| Frontend V1 | Streamlit |
+| Version Control | Git + GitHub |
+| Deployment | Làm sau khi core flow ổn định |
+
+Không bắt buộc giữ nguyên stack nếu trong quá trình làm xuất hiện lý do rõ ràng để thay đổi.
+
+---
+
+# 6. KIẾN TRÚC MODULE BAN ĐẦU
+
+```text
+ABC MINI ERP
+│
+├── Master Data
+│   ├── Supplier
+│   ├── Customer
+│   └── Product
+│
+├── Purchasing
+│   └── Purchase Order
+│
+├── Inventory
+│   ├── Goods Receipt
+│   ├── Delivery
+│   └── Stock
+│
+├── Sales
+│   └── Sales Order
+│
+└── Finance
+    ├── Vendor Invoice
+    ├── Accounts Payable
+    ├── Customer Invoice
+    ├── Accounts Receivable
+    ├── Payment
+    ├── Cash/Bank
+    └── General Ledger cơ bản
+```
+
+Đây chỉ là kiến trúc ban đầu.
+
+ERD chính thức chỉ được chốt khi database được xây và nghiệp vụ đã rõ.
 
-Tự vẽ ERP Overview.
+---
 
-**Output:**
-Một sơ đồ ERP.
+# 7. KR3 — ACTIONS CỤ THỂ
 
-#### 155–180 phút — Action 1.6
+## Action 3.1 — Chốt bài toán ABC Computer
+
+### Case
 
-Không tài liệu.
+ABC Computer:
 
-Tự trả lời:
+1. Mua laptop từ Supplier.
+2. Nhận laptop vào kho.
+3. Nhận hóa đơn Supplier.
+4. Thanh toán Supplier.
+5. Bán laptop cho Customer.
+6. Giao laptop.
+7. Xuất hóa đơn Customer.
+8. Customer thanh toán.
 
-1. ERP là gì?
-2. Vì sao cần ERP?
-3. Các module chính?
-4. Shared Data?
-5. Integration?
-6. Finance nằm ở đâu?
+### Tự trả lời
 
-**Gate:**
-ERP ≥ 3/5.
+- ABC Mini ERP giải quyết vấn đề gì?
+- Ai sử dụng hệ thống?
+- Dữ liệu nào phải được dùng chung?
+- Nếu từng bộ phận quản lý Excel riêng thì chuyện gì xảy ra?
+- Những module nào thực sự cần cho V1?
+- Chức năng nào chưa cần làm?
 
-Integration ≥ 3/5.
+### Output
 
-Nếu chưa đạt:
+- Mô tả bài toán.
+- Danh sách module V1.
+- Danh sách chức năng V1.
+- Danh sách Out of Scope.
 
-ghi phần yếu vào checkpoint.
+### Gate
 
-Không học lại toàn bộ KR1.
+Không nhìn tài liệu, tôi có thể giải thích ABC Mini ERP trong khoảng 1–2 phút.
 
-### 27/08 — KR2: FINANCE CORE — PHẦN 1
+---
 
-#### Mục tiêu thắng
+## Action 3.2 — Khởi tạo project
 
-Hiểu chắc:
+### Cấu trúc ban đầu
 
-- GL.
-- AP.
-- AR.
-- Quan hệ giữa GL/AP/AR.
+```text
+abc-mini-erp/
+│
+├── app/
+├── database/
+├── docs/
+├── tests/
+├── .env
+├── requirements.txt
+└── README.md
+```
 
-#### 0–15 phút — Recall KR1
+### Thiết lập
 
-Không tài liệu.
+- Python environment.
+- FastAPI.
+- PostgreSQL.
+- SQLAlchemy.
+- Pydantic.
+- Git.
 
-Tự nói:
+### Chỉ học khi cần
 
-ERP
+- API là gì?
+- ORM là gì?
+- Database Connection là gì?
+- Environment Variable dùng để làm gì?
 
-→ Integration
+### Output
 
-→ Finance.
+- Project chạy được.
+- FastAPI chạy được.
+- PostgreSQL kết nối thành công.
+- Endpoint `/health` hoạt động.
 
-#### 15–35 phút — Action 2.1
+---
 
-Tìm hiểu:
+## Action 3.3 — Master Data
 
-Finance giải quyết vấn đề gì?
+### Bài toán
 
-**Output:**
-5–8 ý về Finance.
+Muốn mua hoặc bán sản phẩm thì hệ thống phải biết:
 
-#### 35–85 phút — Action 2.2
+```text
+Mua từ ai?
+Bán cho ai?
+Sản phẩm nào?
+```
 
-Học:
+### Xây
 
-Transaction
+#### Supplier
 
-→ Journal Entry
+Tối thiểu:
 
-→ Account
+- supplier_id.
+- name.
+- phone.
+- email.
+- address.
 
-→ GL.
+#### Customer
 
-Bao gồm:
+Tối thiểu:
 
-- GL.
-- Chart of Accounts.
-- Journal Entry.
-- Debit/Credit cơ bản.
+- customer_id.
+- name.
+- phone.
+- email.
+- address.
 
-**Output:**
-Tự giải thích được chuỗi trên.
+#### Product
 
-#### 85–95 phút — Nghỉ
+Tối thiểu:
 
-#### 95–125 phút — Action 2.3
+- product_id.
+- sku.
+- name.
+- price.
 
-Case:
+### Chỉ học khi cần
 
-Mua 20 laptop.
+- Master Data là gì?
+- Tại sao ERP cần Master Data?
+- Supplier được module nào sử dụng?
+- Customer được module nào sử dụng?
+- Product được module nào sử dụng?
+- Shared Data xuất hiện ở đâu?
 
-Đã nhận invoice.
+### Output
 
-Chưa thanh toán.
+Có thể:
 
-Học AP từ case.
+- Create Supplier.
+- View Supplier.
+- Create Customer.
+- View Customer.
+- Create Product.
+- View Product.
 
-**Output:**
-AP case.
-
-#### 125–155 phút — Action 2.4
-
-Case:
-
-Bán 5 laptop.
-
-Khách chưa thanh toán.
-
-Học AR từ case.
-
-**Output:**
-AR case + bảng AP vs AR.
-
-#### 155–165 phút — Nghỉ
-
-#### 165–180 phút — Recall
-
-Đóng tài liệu.
-
-Tự trả lời:
-
-- GL là gì?
-- AP là gì?
-- AR là gì?
-- AP/AR liên quan GL thế nào?
-
-**Gate:**
-GL ≥ 3/5.
-
-AP ≥ 3/5.
-
-AR ≥ 3/5.
-
-### 28/08 — HOÀN THÀNH KR2 + KR3
-
-Thời lượng:
-
-Khoảng 3–3.5 giờ.
-
-#### PHẦN A — KR2
-
-#### 0–20 phút — Recall
-
-Không tài liệu.
+### Gate
 
 Tự giải thích:
 
-GL/AP/AR.
+> Master Data của ABC Mini ERP là gì và tại sao các module phải dùng chung những dữ liệu này?
 
-Xác định điểm yếu.
+---
 
-#### 20–45 phút — Action 2.5
+## Action 3.4 — Purchasing: Purchase Order
 
-Case:
+### Case
 
-Mua Server 100 triệu.
+ABC Computer đặt mua:
 
-Học:
+> 20 laptop từ Supplier.
 
-- Asset.
-- Acquisition Value.
-- Depreciation.
-- Book Value.
+### Xây
 
-**Output:**
-Asset case.
+Purchase Order:
 
-#### 45–70 phút — Action 2.6
+- po_id.
+- supplier_id.
+- order_date.
+- status.
+- total_amount.
 
-Học:
+Purchase Order Item:
 
-- Cash In.
-- Cash Out.
-- Bank.
-- Payment.
-- Reconciliation.
+- po_item_id.
+- po_id.
+- product_id.
+- quantity.
+- unit_price.
+- line_total.
 
-**Output:**
+### Chỉ học khi cần
+
+- Purchase Order là gì?
+- Purchasing chịu trách nhiệm gì?
+- Tại sao PO cần Supplier?
+- Tại sao cần PO Item?
+- Một PO có thể có nhiều Product như thế nào?
+- AP đã xuất hiện chưa?
+
+### Output
+
+- Create Purchase Order.
+- View Purchase Orders.
+- View Purchase Order Detail.
+
+### Gate
+
+Tự giải thích:
+
+```text
+Supplier
+   ↓
+Purchase Order
+   ↓
+Purchase Order Items
+   ↓
+Product
+```
+
+---
+
+## Action 3.5 — Inventory: Goods Receipt
+
+### Case
+
+Supplier giao 20 laptop.
+
+### Xây
+
+Chức năng:
+
+> Receive Goods
+
+Khi thực sự nhận hàng:
+
+```text
+Inventory tăng
+```
+
+Có thể lưu Stock Movement:
+
+```text
+IN +20
+```
+
+### Chỉ học khi cần
+
+- Goods Receipt là gì?
+- Purchasing khác Inventory như thế nào?
+- Stock Movement là gì ở mức cơ bản?
+- Vì sao Purchase Order chưa đồng nghĩa hàng đã vào kho?
+- Purchasing và Inventory tích hợp ở đâu?
+
+### Output
+
+- Nhận được hàng từ PO.
+- Inventory tăng đúng.
+- Xem được tồn kho.
+
+### Gate
+
+Tự giải thích:
+
+> Purchase Order thể hiện việc đặt mua, Goods Receipt mới thể hiện hàng thực sự đã được nhận vào kho.
+
+---
+
+## Action 3.6 — Finance: Vendor Invoice & AP
+
+### Case
+
+Supplier gửi hóa đơn cho ABC Computer.
+
+### Xây
+
+Vendor Invoice tối thiểu:
+
+- vendor_invoice_id.
+- supplier_id.
+- po_id nếu cần.
+- invoice_date.
+- amount.
+- status.
+
+AP View:
+
+| Supplier | Invoice | Amount | Paid | Outstanding | Status |
+|---|---|---:|---:|---:|---|
+
+### Chỉ học khi cần
+
+- Vendor Invoice là gì?
+- AP là gì?
+- PO khác AP như thế nào?
+- Trong Mini ERP của mình, khi nào khoản phải trả được tạo?
+
+### Lưu ý
+
+Quy tắc của ABC Mini ERP phải được mô tả là:
+
+> **Rule của prototype này.**
+
+Không mặc định rằng mọi ERP hoặc mọi hệ thống kế toán đều sử dụng chính xác cùng một workflow.
+
+### Output
+
+- Tạo Vendor Invoice.
+- AP hiển thị khoản ABC Computer còn nợ.
+
+### Gate
+
+Nhìn dữ liệu trong app và trả lời được:
+
+> ABC Computer đang nợ Supplier nào và bao nhiêu?
+
+---
+
+## Action 3.7 — Vendor Payment
+
+### Case
+
+ABC Computer thanh toán Supplier.
+
+### Xây
+
+Payment tối thiểu:
+
+- payment_id.
+- payment_type.
+- reference_id.
+- payment_date.
+- amount.
+- payment_method.
+
+Theo rule V1:
+
+```text
+Vendor Payment
+      ↓
+AP Outstanding giảm
+      ↓
+Cash/Bank cập nhật
+```
+
+### Chỉ học khi cần
+
+- Payment là gì?
+- Outstanding Amount là gì?
+- AP trước và sau payment thay đổi thế nào?
+- Cash/Bank thay đổi thế nào?
+
+### Output
+
+- Ghi nhận Vendor Payment.
+- AP cập nhật.
+- Cash/Bank cập nhật.
+
+---
+
+## Action 3.8 — Sales: Sales Order
+
+### Case
+
+Customer đặt mua:
+
+> 5 laptop.
+
+### Xây
+
+Sales Order:
+
+- so_id.
+- customer_id.
+- order_date.
+- status.
+- total_amount.
+
+Sales Order Item:
+
+- so_item_id.
+- so_id.
+- product_id.
+- quantity.
+- unit_price.
+- line_total.
+
+### Chỉ học khi cần
+
+- Sales Order là gì?
+- Sales module chịu trách nhiệm gì?
+- Tại sao Sales Order chưa đồng nghĩa hàng đã ra khỏi kho?
+- AR đã xuất hiện chưa?
+
+### Output
+
+- Create Sales Order.
+- View Sales Orders.
+- View Sales Order Detail.
+
+---
+
+## Action 3.9 — Inventory: Delivery
+
+### Case
+
+ABC Computer giao 5 laptop cho Customer.
+
+### Xây
+
+Khi Delivery hợp lệ:
+
+```text
+Inventory giảm
+```
+
+Stock Movement:
+
+```text
+OUT -5
+```
+
+### Chỉ học khi cần
+
+- Delivery là gì?
+- Sales ↔ Inventory tích hợp như thế nào?
+- Tại sao không được xuất quá số lượng tồn kho?
+
+### Output
+
+- Delivery hoạt động.
+- Inventory giảm đúng.
+- Không cho xuất vượt tồn kho theo rule V1.
+
+### Gate
+
+Tự giải thích:
+
+```text
+Sales Order
+   ↓
+Delivery
+   ↓
+Inventory giảm
+```
+
+---
+
+## Action 3.10 — Finance: Customer Invoice & AR
+
+### Case
+
+ABC Computer lập hóa đơn cho Customer.
+
+### Xây
+
+Customer Invoice:
+
+- customer_invoice_id.
+- customer_id.
+- so_id nếu cần.
+- invoice_date.
+- amount.
+- status.
+
+AR View:
+
+| Customer | Invoice | Amount | Paid | Outstanding | Status |
+|---|---|---:|---:|---:|---|
+
+### Chỉ học khi cần
+
+- Customer Invoice là gì?
+- AR là gì?
+- AR khác Cash như thế nào?
+- Trong Mini ERP của mình, khi nào khoản phải thu được tạo?
+
+### Output
+
+- Tạo Customer Invoice.
+- AR hiển thị khoản Customer còn nợ.
+
+### Gate
+
+Tự giải thích:
+
+> AR là khoản Customer còn nợ ABC Computer; AR không đồng nghĩa ABC Computer đã nhận được Cash.
+
+---
+
+## Action 3.11 — Customer Payment
+
+### Case
+
+Customer thanh toán.
+
+Theo rule V1:
+
+```text
+Customer Payment
+      ↓
+AR Outstanding giảm
+      ↓
+Cash/Bank cập nhật
+```
+
+### Output
+
+- Ghi nhận Customer Payment.
+- AR cập nhật.
+- Cash/Bank cập nhật.
+
+---
+
+## Action 3.12 — End-to-End Test KR3
+
+Không học kiến thức mới.
+
+Chạy toàn bộ case:
+
+```text
+Tạo Supplier
+     ↓
+Tạo Product
+     ↓
+Purchase Order: 20 laptop
+     ↓
+Goods Receipt
+     ↓
+Inventory = 20
+     ↓
+Vendor Invoice
+     ↓
+AP xuất hiện
+     ↓
+Vendor Payment
+     ↓
+AP giảm
+     ↓
+Tạo Customer
+     ↓
+Sales Order: 5 laptop
+     ↓
+Delivery
+     ↓
+Inventory = 15
+     ↓
+Customer Invoice
+     ↓
+AR xuất hiện
+     ↓
+Customer Payment
+     ↓
+AR giảm
+```
+
+### Tại từng bước phải trả lời
+
+- Module nào đang chạy?
+- Table nào thay đổi?
+- Dữ liệu nào được tạo?
+- Module nào khác bị ảnh hưởng?
+- Finance đã xuất hiện chưa?
+- Vì sao cần bước này?
+
+### Gate KR3
+
+Không nhìn notes:
+
+- demo được toàn bộ case;
+- kể lại được toàn bộ case;
+- giải thích được Integration cơ bản.
+
+Nếu đạt:
+
+> **KR3 hoàn thành.**
+
+---
+
+# 8. KR4 — ACTIONS CỤ THỂ
+
+## Action 4.1 — Finance Integration
+
+Không học Finance mới từ đầu.
+
+Dùng chính sản phẩm để xác định:
+
+```text
+Purchasing
+   ↓
+Vendor Invoice
+   ↓
+AP
+```
+
+```text
+Sales
+   ↓
+Customer Invoice
+   ↓
+AR
+```
+
 ```text
 AP / AR
    ↓
 Payment
    ↓
-Bank
+Cash/Bank
 ```
 
-#### 70–95 phút — Action 2.7
+### Output
 
-Đóng tài liệu.
+Một Finance Integration Diagram dựa trên app thật.
 
-Tự vẽ Finance Architecture.
+---
 
-**Output:**
+## Action 4.2 — General Ledger cơ bản
+
+### Mục tiêu
+
+Không xây hệ thống kế toán Enterprise.
+
+Chỉ cần mô phỏng được:
+
 ```text
-AP ──────┐
-AR ──────┤
-Asset ───┼──→ GL ───→ Financial Reporting
-Cash ────┘
+Business Transaction
+        ↓
+Journal Entry
+        ↓
+Account
+        ↓
+General Ledger
 ```
 
-#### 95–110 phút — Action 2.8
-
-Q&A chéo Finance.
-
-**Gate:**
-Finance Core ≥ 3/5.
-
-#### PHẦN B — KR3
-
-#### 110–120 phút — Nghỉ
-
-#### 120–150 phút — Action 3.1
-
-ABC Computer cần mua 20 laptop.
-
-Dựng P2P.
-
-**Output:**
-Sơ đồ P2P.
-
-#### 150–180 phút — Action 3.2
-
-ABC Computer bán laptop.
-
-Dựng O2C.
-
-**Output:**
-Sơ đồ O2C.
-
-#### 180–200 phút — Action 3.3 + 3.4
-
-Đánh dấu:
-
-- AP.
-- AR.
-- Cash.
-- GL.
-- Finance touchpoints.
-
-Giải thích:
+Có thể sử dụng:
 
 ```text
-Purchasing ↔ Inventory ↔ Finance
-```.
+accounts
+journal_entries
+journal_entry_lines
+```
+
+Giao diện ví dụ:
+
+| Date | Reference | Account | Debit | Credit |
+|---|---|---|---:|---:|
+
+### Chỉ học khi cần
+
+- Transaction nào cần tạo Journal Entry?
+- Account nào bị ảnh hưởng?
+- Debit/Credit được dùng thế nào trong case cụ thể?
+- Posting nghĩa là gì trong phạm vi project?
+
+### Output
+
+Một trong hai:
+
+- General Ledger cơ bản;
+
+hoặc nếu GL quá lớn:
+
+- Accounting Transactions View đủ để demo cách transaction tài chính được ghi nhận.
+
+---
+
+## Action 4.3 — Dashboard
+
+### Dashboard tối thiểu
+
+- Inventory Quantity.
+- Inventory Value nếu có rule rõ.
+- AP Outstanding.
+- AR Outstanding.
+- Cash/Bank Balance.
+- Open Purchase Orders.
+- Open Sales Orders.
+
+### Output
+
+Một trang Dashboard tổng quan của ABC Computer.
+
+---
+
+## Action 4.4 — ERD Level 3
+
+ERD không được vẽ trước rồi ép database chạy theo một sơ đồ tưởng tượng.
+
+ERD phải dựa trên database thực tế đã xây.
+
+### Dự kiến có
+
+- suppliers.
+- customers.
+- products.
+- purchase_orders.
+- purchase_order_items.
+- goods_receipts hoặc stock_movements.
+- vendor_invoices.
+- sales_orders.
+- sales_order_items.
+- deliveries hoặc stock_movements.
+- customer_invoices.
+- payments.
+- accounts.
+- journal_entries.
+- journal_entry_lines.
+
+Tên bảng cuối cùng phụ thuộc vào thiết kế thực tế.
+
+### Với mỗi quan hệ phải giải thích được
+
+- Primary Key là gì?
+- Foreign Key là gì?
+- Quan hệ 1-N nằm ở đâu?
+- Tại sao hai bảng phải liên kết?
+- Dữ liệu nào được dùng chung?
+- Quan hệ đó thể hiện ERP Integration như thế nào?
+
+### Output
+
+- ERD Level 3.
+- Phân tích ERD bằng lời của mình.
+
+---
+
+## Action 4.5 — Integration Test
+
+### P2P trên chính app
 
 ```text
-Sales ↔ Inventory ↔ Finance
-```.
+Purchase Order
+      ↓
+Goods Receipt
+      ↓
+Vendor Invoice
+      ↓
+AP
+      ↓
+Payment
+```
 
-**Output:**
-Hai sơ đồ Integration.
+### O2C trên chính app
 
-#### 200–215 phút — Action 3.5
+```text
+Sales Order
+      ↓
+Delivery
+      ↓
+Customer Invoice
+      ↓
+AR
+      ↓
+Payment
+```
 
-Kể toàn bộ case ABC Computer:
+### Tự trả lời
 
-Mua
+- Purchasing ↔ Inventory tích hợp ở đâu?
+- Purchasing ↔ Finance tích hợp ở đâu?
+- Sales ↔ Inventory tích hợp ở đâu?
+- Sales ↔ Finance tích hợp ở đâu?
+- Shared Data nào được sử dụng?
+- Finance Touchpoints nằm ở đâu?
+- Nếu bỏ Integration thì điều gì xảy ra?
 
-→ Nhập kho
+### Output
 
-→ Invoice
-
-→ Thanh toán
-
-→ Bán
-
-→ Invoice
-
-→ Thu tiền.
-
-**Output:**
-End-to-End ERP Case.
-
-#### Nếu còn thời gian: 215–225 phút
-
-Không tài liệu.
-
-Vẽ lại:
+Hai sơ đồ:
 
 - P2P.
 - O2C.
 
-**Gate:**
-P2P ≥ 3/5.
+Có đánh dấu:
 
-O2C ≥ 3/5.
+- Module.
+- Data.
+- Finance Touchpoints.
 
-Integration ≥ 3/5.
+---
 
-### 29/08 — KR4: MASTERY
-
-Ngày này không học kiến thức mới.
-
-#### 0–30 phút — Brain Dump
+## Action 4.6 — Brain Dump
 
 Không:
 
 - Google.
 - AI.
 - Notes.
+- Source code nếu đang kiểm tra kiến thức.
 
-Viết tất cả những gì nhớ:
+Viết tất cả những gì nhớ về:
 
-ERP
-
-Finance
-
-GL
-
-AP
-
-AR
-
-Asset
-
-Cash
-
-P2P
-
-O2C
-
-Integration.
+- ERP.
+- Shared Data.
+- Integration.
+- Finance.
+- GL.
+- AP.
+- AR.
+- Cash/Bank.
+- Purchasing.
+- Inventory.
+- Sales.
+- P2P.
+- O2C.
+- ABC Mini ERP.
 
 Phần không nhớ:
 
-đánh dấu.
+→ đánh dấu.
 
-#### 30–60 phút — Sơ đồ
+Chỉ mở tài liệu sau khi Brain Dump xong.
 
-Không tài liệu.
+---
 
-Tự vẽ:
+## Action 4.7 — Báo cáo tối thiểu 5 trang A4
 
-1. ERP Overview.
-2. Finance Architecture.
-3. P2P.
-4. O2C.
+Báo cáo không viết như giáo trình ERP.
 
-#### 60–80 phút — Oral Test
+Báo cáo đi từ sản phẩm thực tế.
 
-Nói tối thiểu 10 phút:
+### Outline đề xuất
 
 ```text
-ERP
- ↓
-Finance
- ↓
-GL / AP / AR
- ↓
-P2P / O2C
- ↓
-Integration
-```.
+1. Giới thiệu ERP
 
-Có thể thu âm.
+2. Phân hệ lựa chọn
+   - Finance
+   - Vì sao chọn Finance
 
-#### 80–110 phút — Q&A
+3. Bài toán ABC Computer
+   - Vấn đề cần giải quyết
+   - Vì sao cần ERP
 
-Yêu cầu ChatGPT:
+4. Các module trong ABC Mini ERP
+   - Purchasing
+   - Inventory
+   - Sales
+   - Finance
 
-> Kiểm tra KR4 ERP Finance cho tôi.
+5. Quy trình mua hàng — P2P
 
-Trả lời câu hỏi bất ngờ.
+6. Quy trình bán hàng — O2C
 
-Sai đâu:
+7. Finance Integration
+   - AP
+   - AR
+   - Cash/Bank
+   - GL cơ bản
 
-sửa đúng phần đó.
+8. ERD Level 3
+   - Các bảng
+   - PK/FK
+   - Quan hệ
+   - Shared Data
 
-#### 110–120 phút — Nghỉ
+9. Demo ABC Mini ERP
 
-#### 120–240 phút — Viết báo cáo
-
-Đi theo:
-
-```text
-Brain Dump
-   ↓
-Outline
-   ↓
-ERP
-   ↓
-Finance
-   ↓
-GL / AP / AR
-   ↓
-Asset / Cash
-   ↓
-P2P / O2C
-   ↓
-Integration
-   ↓
-Diagrams
-   ↓
-Conclusion
+10. Kết luận
 ```
 
-Yêu cầu:
+### Yêu cầu
 
 - ≥ 5 trang A4.
-- ≥ 3 sơ đồ.
-- Nội dung viết bằng cách hiểu của bản thân.
+- Viết bằng cách hiểu của bản thân.
+- Không copy-paste AI/Google.
+- Có sơ đồ tự vẽ.
+- Có ERD Level 3.
+- Có ví dụ từ chính Mini ERP.
+- Nguồn chỉ dùng để kiểm chứng.
 
-Nguồn chỉ được dùng để:
+---
 
-- kiểm tra thuật ngữ;
-- kiểm chứng thông tin;
-- sửa hiểu sai.
+## Action 4.8 — Slide Demo
 
-Không tìm kiến thức mới.
+Slide xem sản phẩm như một project.
 
-## 8. NGUYÊN TẮC THỰC THI
+### Cấu trúc đề xuất
 
-### Nguyên tắc 1
-KR quyết định Action.
+```text
+Slide 1 — Problem
 
-### Nguyên tắc 2
-Action quyết định nguồn.
+Slide 2 — ABC Mini ERP Solution
 
-Không để tài liệu quyết định mình phải học gì.
+Slide 3 — Modules
 
-### Nguyên tắc 3
-Thời gian của block không phải deadline hoàn thành tài liệu.
+Slide 4 — P2P Flow
+
+Slide 5 — O2C Flow
+
+Slide 6 — Finance Integration
+
+Slide 7 — ERD Level 3
+
+Slide 8 — Product Demo
+
+Slide 9 — Value / Future Development
+```
+
+Không biến slide thành tài liệu chứa toàn bộ định nghĩa ERP.
+
+---
+
+## Action 4.9 — Final Demo
+
+Demo theo một case duy nhất:
+
+> ABC Computer mua 20 laptop từ Supplier, nhập kho và thanh toán; sau đó bán 5 laptop cho Customer và nhận thanh toán.
+
+Trong lúc demo phải chỉ ra:
+
+- Module nào đang chạy.
+- Data nào được tạo.
+- Inventory thay đổi ra sao.
+- AP xuất hiện ở đâu.
+- AR xuất hiện ở đâu.
+- Cash/Bank thay đổi ở đâu.
+- Integration xảy ra ở đâu.
+- GL nhận dữ liệu như thế nào nếu đã triển khai.
+
+---
+
+## Action 4.10 — Final Q&A
+
+Yêu cầu ChatGPT đặt câu hỏi ngẫu nhiên.
+
+Không hỏi theo thứ tự notes.
 
 Ví dụ:
 
-> 50 phút học GL
+- Vì sao Purchase Order chưa làm Inventory tăng?
+- Supplier thuộc module nào?
+- Product có phải Shared Data không?
+- Goods Receipt giải quyết vấn đề gì?
+- AP khác Purchase Order như thế nào?
+- AR khác Cash như thế nào?
+- Vì sao Sales cần liên kết Inventory?
+- P2P của ABC Mini ERP chạy như thế nào?
+- O2C chạy như thế nào?
+- ERD thể hiện Integration ở đâu?
+- GL nhận dữ liệu từ những nghiệp vụ nào?
+- Nếu Sales và Inventory dùng database riêng thì vấn đề gì xảy ra?
 
-không có nghĩa:
+Sai câu nào:
 
-> Phải đọc hết trang General Ledger trong 50 phút.
+→ chỉ sửa đúng phần đó.
 
-Mà nghĩa:
+Không học lại toàn bộ ERP.
 
-> Tôi dành tối đa khoảng 50 phút để xây hiểu biết cần thiết về GL.
+---
 
-### Nguyên tắc 4
-Nếu một nguồn không giúp hiểu sau một khoảng thời gian hợp lý:
+# 9. CHECKPOINT
 
-→ bỏ nguồn đó.
+## Sau mỗi Action lớn
 
-Không cố hoàn thành nguồn.
+Ghi:
 
-### Nguyên tắc 5
-Nếu gặp tiếng Anh không hiểu:
+```markdown
+## Action X.X
 
-→ gửi đoạn đó cho ChatGPT giải thích tiếng Việt.
+### Tôi đã làm được
 
-Không dành hàng chục phút dịch từng câu.
+- ...
 
-### Nguyên tắc 6
-Học theo chu trình:
+### Tôi đã hiểu được
 
-Đọc/Xem
+- ...
 
-→ Hiểu
+### Tôi chưa chắc
 
-→ Đóng tài liệu
+- ...
 
-→ Tự giải thích
+### Output
 
-→ Tự lấy ví dụ
+- ...
 
-→ Tự vẽ
+### Mức hiểu
 
-→ Mở lại kiểm chứng
+3/5
 
-→ Sửa hiểu sai.
+### Việc tiếp theo
 
-### Nguyên tắc 7
-Không đánh giá tiến độ bằng:
+...
+```
 
-> Tôi đã xem bao nhiêu video?
+---
 
-Đánh giá bằng:
+## Sau mỗi KR
 
-> Tôi có tự giải thích được không?
+Checkpoint gồm:
 
-### Nguyên tắc 8
-Mức hiểu:
+```text
+Actions đã hoàn thành
+        ↓
+Tôi đã hiểu được
+        ↓
+Output đã tạo
+        ↓
+Bug / lỗ hổng
+        ↓
+Kiến thức cần kiểm chứng
+        ↓
+Mức hiểu
+        ↓
+Trạng thái KR
+        ↓
+Việc tiếp theo
+```
+
+---
+
+# 10. NGUỒN HỌC
+
+## Nguyên tắc
+
+Không còn:
+
+```text
+Source
+  ↓
+Học hết Source
+  ↓
+Tìm xem dùng vào đâu
+```
+
+Mà là:
+
+```text
+Chức năng đang xây
+       ↓
+Có câu hỏi
+       ↓
+Tìm nguồn ngắn nhất đủ trả lời
+       ↓
+Hiểu
+       ↓
+Đóng nguồn
+       ↓
+Tiếp tục thực hành
+```
+
+---
+
+## Nguồn ưu tiên khi cần kiểm chứng nghiệp vụ
+
+- Microsoft Learn.
+- Odoo Documentation.
+- Tài liệu ERP chính thức của vendor.
+- Nguồn kế toán cơ bản đáng tin cậy khi cần xác minh thuật ngữ.
+
+Không đặt mục tiêu:
+
+- học Odoo;
+- học SAP;
+- học Microsoft Dynamics;
+
+trừ khi sau này có Objective riêng.
+
+Các vendor chỉ là nguồn tham khảo để hiểu nghiệp vụ ERP.
+
+---
+
+# 11. CÁCH SỬ DỤNG CHATGPT
+
+ChatGPT được dùng để:
+
+- Giải thích nguồn tiếng Anh.
+- Đặt câu hỏi kiểm tra.
+- Hướng dẫn code từng bước.
+- Debug.
+- Review database.
+- Review API.
+- Review ERD.
+- Kiểm tra hiểu sai.
+- Đối chiếu nghiệp vụ với nguồn.
+- Review output sau mỗi Action.
+
+Không sử dụng ChatGPT để:
+
+- Viết toàn bộ project thay cho tôi.
+- Copy code mà không hiểu.
+- Copy nguyên nội dung AI vào báo cáo.
+- Tạo hàng loạt kiến thức ngoài scope.
+- Tự động quyết định mở rộng project.
+
+---
+
+# 12. CÁCH HỌC THUẬT NGỮ TIẾNG ANH
+
+Không học danh sách từ vựng riêng.
+
+Mỗi thuật ngữ phải gắn với chức năng thực tế.
+
+Ví dụ:
+
+```text
+Goods Receipt
+→ ghi nhận việc hàng thực sự được nhận
+→ trong ABC Mini ERP:
+   Receive Goods làm Inventory tăng
+```
+
+```text
+Accounts Receivable
+→ khoản Customer còn nợ công ty
+→ trong ABC Mini ERP:
+   Customer Invoice tạo khoản AR
+```
+
+Cách ghi:
+
+```text
+Thuật ngữ
+→ cách hiểu bằng tiếng Việt
+→ chức năng trong Mini ERP
+```
+
+---
+
+# 13. MỨC HIỂU
 
 | Mức | Ý nghĩa |
 |---:|---|
 | 0 | Chưa biết |
 | 1 | Đã nghe qua |
-| 2 | Hiểu khi nhìn tài liệu |
-| 3 | Không nhìn tài liệu vẫn giải thích được |
-| 4 | Tự lấy ví dụ và áp dụng được |
-| 5 | Có thể giải thích lại rõ ràng cho người khác |
+| 2 | Hiểu khi nhìn tài liệu/code |
+| 3 | Không nhìn vẫn giải thích được |
+| 4 | Tự áp dụng vào chức năng hoặc case mới |
+| 5 | Có thể giải thích rõ cho người khác |
 
-> **Mức tối thiểu cho kiến thức CORE: 3/5.**
+### Mục tiêu
 
-## 9. BỨC TRANH TỔNG THỂ
+Kiến thức CORE:
+
+> **≥ 3/5**
+
+Những phần trực tiếp tự xây:
+
+> **Cố gắng đạt 4/5**
+
+Không cần tất cả kiến thức ERP đạt 5/5.
+
+---
+
+# 14. THỨ TỰ THỰC HIỆN
+
+Không gắn ngày cứng.
+
+Tiến độ phụ thuộc vào việc hoàn thành sản phẩm.
+
 ```text
-O — Objective
-│
-├── KR1 — ERP Foundation
-│   ├── ERP
-│   ├── Modules
-│   ├── Shared Data
-│   └── Integration
-│
-├── KR2 — Finance Core
-│   ├── GL
-│   ├── Chart of Accounts
-│   ├── Journal Entry
-│   ├── AP
-│   ├── AR
-│   ├── Asset
-│   └── Cash / Bank
-│
-├── KR3 — Business Process & Integration
-│   ├── P2P
-│   ├── O2C
-│   ├── Finance Touchpoints
-│   └── End-to-End ERP Case
-│
-└── KR4 — Mastery
-    ├── Brain Dump
-    ├── Diagrams
-    ├── Oral Test
-    ├── Q&A
-    └── Report ≥ 5 A4
+KR1 — ERP Foundation ✅
+          ↓
+KR2 — Finance Core ✅
+          ↓
+KR3 — Build Core ERP
+          │
+          ├── Action 3.1 — Scope
+          │
+          ├── Action 3.2 — Project Setup
+          │
+          ├── Action 3.3 — Master Data
+          │
+          ├── Action 3.4 — Purchase Order
+          │
+          ├── Action 3.5 — Goods Receipt
+          │
+          ├── Action 3.6 — Vendor Invoice / AP
+          │
+          ├── Action 3.7 — Vendor Payment
+          │
+          ├── Action 3.8 — Sales Order
+          │
+          ├── Action 3.9 — Delivery
+          │
+          ├── Action 3.10 — Customer Invoice / AR
+          │
+          ├── Action 3.11 — Customer Payment
+          │
+          └── Action 3.12 — End-to-End Test
+          ↓
+KR4 — Integration & Deliverables
+          │
+          ├── Finance Integration
+          ├── GL cơ bản
+          ├── Dashboard
+          ├── ERD Level 3
+          ├── Integration Test
+          ├── Brain Dump
+          ├── Report ≥ 5 A4
+          ├── Slide
+          ├── Demo
+          └── Final Q&A
 ```
-## 10. PHÂN BỔ NGÀY
-| Ngày | Trọng tâm |
-|---|---|
-| **26/08** | KR1 — ERP Foundation |
-| **27/08** | KR2 — GL + AP + AR |
-| **28/08** | Hoàn thành KR2 — Asset + Cash + Finance Architecture; KR3 — P2P + O2C + Integration |
-| **29/08** | KR4 — Brain Dump + Diagram + Oral Test + Q&A + Report |
-## 11. ĐÍCH CUỐI CÙNG
+
+---
+
+# 15. DEFINITION OF DONE — ABC MINI ERP V1
+
+ABC Mini ERP V1 chỉ được xem là hoàn thành khi:
+
+- [ ] Backend hoạt động.
+- [ ] PostgreSQL lưu dữ liệu đúng.
+- [ ] Có Supplier.
+- [ ] Có Customer.
+- [ ] Có Product.
+- [ ] Purchase Order hoạt động.
+- [ ] Goods Receipt làm Inventory tăng.
+- [ ] Vendor Invoice tạo khoản AP.
+- [ ] Vendor Payment cập nhật AP.
+- [ ] Sales Order hoạt động.
+- [ ] Delivery làm Inventory giảm.
+- [ ] Customer Invoice tạo khoản AR.
+- [ ] Customer Payment cập nhật AR.
+- [ ] Cash/Bank được cập nhật theo rule V1.
+- [ ] Có GL hoặc Accounting Transactions View cơ bản.
+- [ ] Có Dashboard.
+- [ ] Có ERD Level 3.
+- [ ] Demo được P2P.
+- [ ] Demo được O2C.
+- [ ] Tự giải thích được Integration.
+- [ ] Có báo cáo ≥ 5 trang A4.
+- [ ] Có slide demo.
+- [ ] Có thể tự trình bày sản phẩm.
+
+---
+
+# 16. BỨC TRANH TỔNG THỂ
+
+```text
+                OBJECTIVE
+                    │
+                    ↓
+            XÂY ABC MINI ERP
+                    │
+        ┌───────────┼───────────┐
+        │           │           │
+        ↓           ↓           ↓
+   Purchasing   Inventory      Sales
+        │           │           │
+        └───────────┼───────────┘
+                    ↓
+                  Finance
+                    │
+        ┌───────────┼───────────┐
+        ↓           ↓           ↓
+       AP          AR       Cash/Bank
+        └───────────┼───────────┘
+                    ↓
+                  GL cơ bản
+                    │
+                    ↓
+                Dashboard
+                    │
+                    ↓
+             ERP Integration
+                    │
+        ┌───────────┼───────────┐
+        ↓           ↓           ↓
+       ERD        Report       Demo
+```
+
+---
+
+# 17. ĐÍCH CUỐI CÙNG
+
+Đích cuối cùng không phải:
+
+> Tôi đã đọc xong tài liệu ERP.
 
 Không phải:
 
-> Tôi đã học ERP.
+> Tôi nhớ thật nhiều thuật ngữ ERP.
+
+Không phải:
+
+> Tôi đã hoàn thành một course ERP.
 
 Mà là:
 
-> **Đích cuối cùng:** Nếu có người bắt đầu bàn về ERP hoặc ERP Finance, tôi có đủ kiến thức trong đầu để tiếp tục cuộc trò chuyện, giải thích, đặt ví dụ, vẽ quy trình và liên hệ các khái niệm mà không phải liên tục tra cứu.
+> **Tôi đã tự xây một Mini ERP có Purchasing, Inventory, Sales và Finance. Tôi hiểu tại sao từng chức năng tồn tại, dữ liệu đi qua các module như thế nào, Finance bị ảnh hưởng ở đâu và có thể dùng chính sản phẩm của mình để giải thích ERP Integration.**
+
+Sau khi hoàn thành, tôi phải có thể:
+
+- Mở source code và giải thích.
+- Mở database và giải thích.
+- Mở ERD và giải thích.
+- Demo một nghiệp vụ mua hàng.
+- Demo một nghiệp vụ bán hàng.
+- Giải thích P2P.
+- Giải thích O2C.
+- Giải thích AP.
+- Giải thích AR.
+- Giải thích Cash/Bank.
+- Giải thích GL ở mức project.
+- Giải thích Shared Data.
+- Giải thích Integration.
+- Viết bài thu hoạch bằng cách hiểu của bản thân.
+- Trình bày ABC Mini ERP như một sản phẩm thực tế.

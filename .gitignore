@@ -1,0 +1,12 @@
+# Python virtual environment
+abc-mini-erp/.venv/
+
+# Environment variables
+abc-mini-erp/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/

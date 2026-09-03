@@ -1,0 +1,76 @@
+# CHECKPOINT — KR2 Finance Core
+
+## 1. Actions đã hoàn thành
+
+- [x] Action 2.1 — Finance Overview
+- [x] Action 2.2 — General Ledger
+- [x] Action 2.3 — Accounts Payable
+- [x] Action 2.4 — Accounts Receivable
+- [x] Action 2.5 — Asset Accounting
+- [x] Action 2.6 — Cash/Bank Management
+- [x] Action 2.7 — Finance Architecture
+- [x] Action 2.8 — Q&A chéo KR2
+
+## 2. Tôi đã hiểu được
+
+- Finance không chỉ quản lý tiền mặt mà còn theo dõi công nợ, doanh thu, chi phí, tài sản, tiền trong ngân hàng và tình hình tài chính của doanh nghiệp.
+
+- Một Business Transaction có thể ảnh hưởng đến nhiều Account. Journal Entry dùng để ghi nhận các ảnh hưởng đó bằng Debit/Credit, sau đó các phát sinh được tập hợp trong General Ledger.
+
+- Chart of Accounts giúp chuẩn hóa danh sách Account về tên, mã và cách sử dụng để dữ liệu tài chính được ghi nhận nhất quán.
+
+- Accounts Payable dùng để theo dõi số tiền doanh nghiệp còn nợ nhà cung cấp. Khi thanh toán, AP giảm và Cash/Bank giảm.
+
+- Accounts Receivable dùng để theo dõi số tiền khách hàng còn nợ doanh nghiệp. Khi khách thanh toán, AR giảm và Cash/Bank tăng.
+
+- Asset Accounting giúp Finance theo dõi tài sản cố định, giá trị ban đầu, khấu hao và giá trị còn lại trên sổ.
+
+- Cash/Bank Management giúp theo dõi dòng tiền vào/ra và các khoản thanh toán. Bank Reconciliation dùng để đối chiếu dữ liệu trong ERP với sao kê ngân hàng.
+
+- AP, AR, Asset và Cash/Bank đều liên quan đến GL vì các phát sinh tài chính của chúng cần được ghi nhận và tổng hợp để phục vụ Financial Reports.
+
+## 3. Output đã tạo
+
+- [x] Chuỗi Business Transaction → Journal Entry → Account → GL
+- [x] Case AP
+- [x] Case AR
+- [x] Bảng AP vs AR
+- [x] Case Asset Accounting
+- [x] Luồng AP/AR → Payment → Cash/Bank
+- [x] Finance Architecture
+- [x] Q&A chéo KR2
+
+## 4. Tự đánh giá
+
+| Nội dung | Mức hiểu |
+|---|---:|
+| Finance Overview | 3/5 |
+| General Ledger | 3/5 |
+| Accounts Payable | 3/5 |
+| Accounts Receivable | 3/5 |
+| Asset Accounting | 3/5 |
+| Cash/Bank Management | 3/5 |
+| Finance Architecture | 3/5 |
+
+## 5. Trạng thái KR2
+
+- [x] Đạt mức tối thiểu 3/5
+
+## 6. Điểm cần đối chiếu với nguồn
+
+- Thời điểm ghi nhận AP.
+- Thời điểm ghi nhận AR.
+- Cách Journal Entry được đưa vào General Ledger.
+- Debit/Credit ở mức cơ bản.
+- Quan hệ giữa Asset Accounting và GL.
+- Bank Reconciliation.
+
+## 7. Việc tiếp theo
+
+Đối chiếu KR2 với nguồn độc lập.
+
+Nếu phát hiện hiểu sai:
+- Chỉ sửa đúng lỗ hổng.
+- Không học lại toàn bộ KR2.
+
+Sau khi đối chiếu xong và sửa các điểm sai, mới bắt đầu KR3.
